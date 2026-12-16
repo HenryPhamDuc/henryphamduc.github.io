@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Step A (2026-12-16): portal pages + section indexes only, while legacy sections await migration/redirects. ES homepage excluded pending Henry decision. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://henryphamduc.github.io/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/vi/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/bio.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/career-advice/ai-paradox.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/career-advice/skilled-trades.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/vi/loi-khuyen-huong-nghiep/nghich-ly-ai.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/vi/loi-khuyen-huong-nghiep/tho-gioi.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/visual-coaching-library/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/biomechanics/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/ai-book/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/mylife.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/en/mylife.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/tennis-wiki-en/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/tennis-wiki-vi/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/taichi-wiki/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/taichi-wiki-en/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/tennisknowledgebase/en/index.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/tennisknowledgebase/vi/index.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/taichiknowledgebase/en/index.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/taichiknowledgebase/vi/index.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/tennis-biomechanics/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/tennis/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://henryphamduc.github.io/taichi/</loc><lastmod>2026-12-16</lastmod></url>
+</urlset>

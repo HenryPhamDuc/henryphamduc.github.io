@@ -1,2 +1,3 @@
 User-agent: *
 Disallow: /giapha/
+Sitemap: https://henryphamduc.github.io/sitemap.xml
