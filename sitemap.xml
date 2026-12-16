@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Step A (2026-12-16): portal pages + section indexes only, while legacy sections await migration/redirects. ES homepage excluded pending Henry decision. -->
+<!-- Step A (2026-12-16): portal pages + section indexes only, while legacy sections await migration/redirects. ES dropped Step B, redirects to home, excluded. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://henryphamduc.github.io/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://henryphamduc.github.io/vi/</loc><lastmod>2026-12-16</lastmod></url>
