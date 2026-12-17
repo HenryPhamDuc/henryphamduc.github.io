@@ -6,15 +6,15 @@
       "name_en": "Geotechnical Field Judgment",
       "name_vi": "Phán đoán hiện trường địa kỹ thuật",
       "portal": "https://geoinst.github.io/",
-      "rss_feed": null,
-      "status": "in-production"
+      "rss_feed": "https://media.rss.com/mot-doi-chuyen-ong/feed.xml",
+      "status": "live"
     },
     {
       "slug": "machine",
       "name_en": "Machine Building Career Guide",
       "name_vi": "Cẩm nang nghề chế tạo máy",
       "portal": "https://machine-ctm.github.io/",
-      "rss_feed": null,
+      "rss_feed": "https://media.rss.com/mot-doi-chuyen-ong/feed.xml",
       "status": "in-production"
     },
     {
@@ -22,7 +22,7 @@
       "name_en": "ProBizIntel: Heavy Industry Careers",
       "name_vi": "ProBizIntel: Sự nghiệp công nghiệp nặng",
       "portal": "https://probizintel.github.io/",
-      "rss_feed": null,
+      "rss_feed": "https://media.rss.com/mot-doi-chuyen-ong/feed.xml",
       "status": "in-production"
     },
     {
@@ -30,8 +30,8 @@
       "name_en": "Close the Loop: Process Control Careers",
       "name_vi": "Khép vòng điều khiển: Sự nghiệp điều khiển quá trình",
       "portal": "https://pro-instcontrol.github.io/",
-      "rss_feed": null,
-      "status": "pilot-live-qa"
+      "rss_feed": "https://media.rss.com/mot-doi-chuyen-ong/feed.xml",
+      "status": "live"
     }
   ],
   "episodes": [
@@ -42,7 +42,7 @@
       "lang": "en",
       "title": "Close the Loop: A Young Engineer's Guide to Process Control Careers",
       "duration": "68 min",
-      "rss_url": null,
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3435891",
       "archive_url": "https://archive.org/details/alex-process-control-close-the-loop-en",
       "archive_mp3": "https://archive.org/download/alex-process-control-close-the-loop-en/process-control-audiobook-en.mp3",
       "drive_url": "https://drive.google.com/file/d/1biX_XqpDuq972T6E7KH0u1WBcyFVr2cI/view?usp=drivesdk"
@@ -55,7 +55,7 @@
       "lang": "en",
       "title": "Name the Manipulated Variable: The First Question Every Young I&C Engineer Must Ask",
       "duration": "10 min",
-      "rss_url": null,
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3435895",
       "archive_url": "https://archive.org/details/alex-process-control-name-the-manipulated-variable-en",
       "archive_mp3": "https://archive.org/download/alex-process-control-name-the-manipulated-variable-en/process-control-podcast-s1e1-en.mp3",
       "drive_url": "https://drive.google.com/file/d/1MQfIjQ_mv3qsYEf1Xbl7s19xEAb7vaHD/view?usp=drivesdk"
@@ -67,7 +67,7 @@
       "lang": "vi",
       "title": "Khép vòng điều khiển: Cẩm nang nghề điều khiển quá trình cho kỹ sư trẻ",
       "duration": "72 min",
-      "rss_url": null,
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3435898",
       "archive_url": "https://archive.org/details/alex-process-control-close-the-loop-vi",
       "archive_mp3": "https://archive.org/download/alex-process-control-close-the-loop-vi/process-control-audiobook-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1nrqe__isA73JxJi4-gGmLw8cVPxKzfLW/view?usp=drivesdk"
@@ -80,10 +80,25 @@
       "lang": "vi",
       "title": "Gọi đúng tên biến thao tác: Câu hỏi đầu tiên mọi kỹ sư I&C trẻ phải hỏi",
       "duration": "12 min",
-      "rss_url": null,
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3435904",
       "archive_url": "https://archive.org/details/alex-process-control-name-the-manipulated-variable-vi",
       "archive_mp3": "https://archive.org/download/alex-process-control-name-the-manipulated-variable-vi/process-control-podcast-s1e2-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1t3SmjxCRmK8f8F-pwghYcUEwS1ze-oFD/view?usp=drivesdk"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 1,
+      "episode": 1,
+      "lang": "en",
+      "title": "Ask the Question Before the Sensor",
+      "duration": "8 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3437737",
+      "rss_season": 1,
+      "rss_episode": 8,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s1e1-en",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e1-en/geotechnical-podcast-s1e1-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1dPx7ddujWZdmfNKONzY2RJMp6CAaZ_JP/view?usp=drivesdk"
     }
   ]
 }
