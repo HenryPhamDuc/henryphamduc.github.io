@@ -15,7 +15,7 @@
       "name_vi": "Cẩm nang nghề chế tạo máy",
       "portal": "https://machine-ctm.github.io/",
       "rss_feed": "https://media.rss.com/mot-doi-chuyen-ong/feed.xml",
-      "status": "in-production"
+      "status": "live"
     },
     {
       "slug": "probizintel",
@@ -114,6 +114,36 @@
       "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s1e2-vi",
       "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e2-vi/geotechnical-podcast-s1e2-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/18SsQMuGHB3rb32IkgLQ6phqlaNQJ-A_g/view?usp=drivesdk"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 1,
+      "episode": 1,
+      "lang": "en",
+      "title": "Choose the Process Family Before the Machine",
+      "duration": "4 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3440056",
+      "rss_season": 2,
+      "rss_episode": 1,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s1e1-process-family-en",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e1-process-family-en/machine-podcast-s1e1-process-family-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1F_437zOwfSsWfRBxwgtkW3X6_Zc28_PN/view"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 1,
+      "episode": 2,
+      "lang": "vi",
+      "title": "Chọn họ gia công trước khi chọn máy",
+      "duration": "4 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3440071",
+      "rss_season": 2,
+      "rss_episode": 2,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s1e2-ho-gia-cong-vi",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e2-ho-gia-cong-vi/machine-podcast-s1e2-ho-gia-cong-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1x8-aBaIAai6SpYgVPpnO9tPcS2xxdjRJ/view"
     }
   ]
 }
