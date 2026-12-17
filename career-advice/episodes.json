@@ -31,8 +31,34 @@
       "name_vi": "Khép vòng điều khiển: Sự nghiệp điều khiển quá trình",
       "portal": "https://pro-instcontrol.github.io/",
       "rss_feed": null,
-      "status": "in-production"
+      "status": "pilot-live-qa"
     }
   ],
-  "episodes": []
+  "episodes": [
+    {
+      "show": "process-control",
+      "type": "audiobook",
+      "book": 1,
+      "lang": "en",
+      "title": "Close the Loop: A Young Engineer's Guide to Process Control Careers",
+      "duration": "68 min",
+      "rss_url": null,
+      "archive_url": "https://archive.org/details/alex-process-control-close-the-loop-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-close-the-loop-en/process-control-audiobook-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1biX_XqpDuq972T6E7KH0u1WBcyFVr2cI/view?usp=drivesdk"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 1,
+      "episode": 1,
+      "lang": "en",
+      "title": "Name the Manipulated Variable: The First Question Every Young I&C Engineer Must Ask",
+      "duration": "10 min",
+      "rss_url": null,
+      "archive_url": "https://archive.org/details/alex-process-control-name-the-manipulated-variable-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-name-the-manipulated-variable-en/process-control-podcast-s1e1-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1MQfIjQ_mv3qsYEf1Xbl7s19xEAb7vaHD/view?usp=drivesdk"
+    }
+  ]
 }
