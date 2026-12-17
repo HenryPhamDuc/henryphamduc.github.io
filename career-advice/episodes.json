@@ -59,6 +59,31 @@
       "archive_url": "https://archive.org/details/alex-process-control-name-the-manipulated-variable-en",
       "archive_mp3": "https://archive.org/download/alex-process-control-name-the-manipulated-variable-en/process-control-podcast-s1e1-en.mp3",
       "drive_url": "https://drive.google.com/file/d/1MQfIjQ_mv3qsYEf1Xbl7s19xEAb7vaHD/view?usp=drivesdk"
+    },
+    {
+      "show": "process-control",
+      "type": "audiobook",
+      "book": 2,
+      "lang": "vi",
+      "title": "Khép vòng điều khiển: Cẩm nang nghề điều khiển quá trình cho kỹ sư trẻ",
+      "duration": "72 min",
+      "rss_url": null,
+      "archive_url": "https://archive.org/details/alex-process-control-close-the-loop-vi",
+      "archive_mp3": "https://archive.org/download/alex-process-control-close-the-loop-vi/process-control-audiobook-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1nrqe__isA73JxJi4-gGmLw8cVPxKzfLW/view?usp=drivesdk"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 1,
+      "episode": 2,
+      "lang": "vi",
+      "title": "Gọi đúng tên biến thao tác: Câu hỏi đầu tiên mọi kỹ sư I&C trẻ phải hỏi",
+      "duration": "12 min",
+      "rss_url": null,
+      "archive_url": "https://archive.org/details/alex-process-control-name-the-manipulated-variable-vi",
+      "archive_mp3": "https://archive.org/download/alex-process-control-name-the-manipulated-variable-vi/process-control-podcast-s1e2-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1t3SmjxCRmK8f8F-pwghYcUEwS1ze-oFD/view?usp=drivesdk"
     }
   ]
 }
