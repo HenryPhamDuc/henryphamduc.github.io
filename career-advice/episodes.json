@@ -1,0 +1,38 @@
+{
+  "note": "Add one entry per published episode. Masters/MP3 on Google Drive + Archive.org (henry.phamduc) + RSS.com only; never commit media to GitHub.",
+  "shows": [
+    {
+      "slug": "geotechnical",
+      "name_en": "Geotechnical Field Judgment",
+      "name_vi": "Phán đoán hiện trường địa kỹ thuật",
+      "portal": "https://geoinst.github.io/",
+      "rss_feed": null,
+      "status": "in-production"
+    },
+    {
+      "slug": "machine",
+      "name_en": "Machine Building Career Guide",
+      "name_vi": "Cẩm nang nghề chế tạo máy",
+      "portal": "https://machine-ctm.github.io/",
+      "rss_feed": null,
+      "status": "in-production"
+    },
+    {
+      "slug": "probizintel",
+      "name_en": "ProBizIntel: Heavy Industry Careers",
+      "name_vi": "ProBizIntel: Sự nghiệp công nghiệp nặng",
+      "portal": "https://probizintel.github.io/",
+      "rss_feed": null,
+      "status": "in-production"
+    },
+    {
+      "slug": "process-control",
+      "name_en": "Close the Loop: Process Control Careers",
+      "name_vi": "Khép vòng điều khiển: Sự nghiệp điều khiển quá trình",
+      "portal": "https://pro-instcontrol.github.io/",
+      "rss_feed": null,
+      "status": "in-production"
+    }
+  ],
+  "episodes": []
+}
