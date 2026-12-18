@@ -169,10 +169,10 @@
       "duration": "9 min",
       "rss_season": 2,
       "rss_episode": 4,
-      "status": "pending-rss-signin",
       "archive_url": "https://archive.org/details/alex-probizintel-the-gate-meeting-en",
       "archive_mp3": "https://archive.org/download/alex-probizintel-the-gate-meeting-en/probizintel-podcast-s1e1-the-gate-meeting-en.mp3",
-      "drive_url": "https://drive.google.com/file/d/1TqPZNFBIavWEEkMFz36rVz7V58Uu-hAN/view?usp=drivesdk"
+      "drive_url": "https://drive.google.com/file/d/1TqPZNFBIavWEEkMFz36rVz7V58Uu-hAN/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3444714"
     },
     {
       "show": "probizintel",
@@ -184,10 +184,10 @@
       "duration": "10 min",
       "rss_season": 2,
       "rss_episode": 5,
-      "status": "pending-rss-signin",
       "archive_url": "https://archive.org/details/alex-probizintel-the-gate-meeting-vi",
       "archive_mp3": "https://archive.org/download/alex-probizintel-the-gate-meeting-vi/probizintel-podcast-s1e2-the-gate-meeting-vi.mp3",
-      "drive_url": "https://drive.google.com/file/d/1G75fN8GP6Gfx9MGNeFpBlzS9K5JWjJC9/view?usp=drivesdk"
+      "drive_url": "https://drive.google.com/file/d/1G75fN8GP6Gfx9MGNeFpBlzS9K5JWjJC9/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3444717"
     }
   ]
 }
