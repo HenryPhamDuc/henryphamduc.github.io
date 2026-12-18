@@ -188,6 +188,36 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-the-gate-meeting-vi/probizintel-podcast-s1e2-the-gate-meeting-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1G75fN8GP6Gfx9MGNeFpBlzS9K5JWjJC9/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3444717"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 1,
+      "episode": 3,
+      "lang": "en",
+      "title": "Pressure: The Foundation Measurement",
+      "duration": "9 min",
+      "rss_season": 2,
+      "rss_episode": 6,
+      "archive_url": "https://archive.org/details/alex-process-control-pressure-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-pressure-en/process-podcast-s1e3-pressure-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1kFOspNLU5QCYQBSshd7FBIFtA7eEIE6_/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3445200"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 1,
+      "episode": 4,
+      "lang": "vi",
+      "title": "Áp suất: phép đo nền tảng",
+      "duration": "10 min",
+      "rss_season": 2,
+      "rss_episode": 7,
+      "archive_url": "https://archive.org/details/alex-process-control-pressure-vi",
+      "archive_mp3": "https://archive.org/download/alex-process-control-pressure-vi/process-podcast-s1e4-pressure-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1x2OrhKcSPKWeleiWczd80fN8KxQnQL3v/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3445206"
     }
   ]
 }
