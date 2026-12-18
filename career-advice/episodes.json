@@ -144,6 +144,20 @@
       "archive_url": "https://archive.org/details/alex-machine-podcast-s1e2-ho-gia-cong-vi",
       "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e2-ho-gia-cong-vi/machine-podcast-s1e2-ho-gia-cong-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1x8-aBaIAai6SpYgVPpnO9tPcS2xxdjRJ/view"
+    },
+    {
+      "show": "geotechnical",
+      "type": "audiobook",
+      "book": 1,
+      "lang": "en",
+      "title": "Ask the Ground a Question: Geotechnical Field Judgment",
+      "duration": "61 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3440604/",
+      "rss_season": 2,
+      "rss_episode": 3,
+      "archive_url": "https://archive.org/details/alex-geotechnical-ask-the-ground-a-question-en",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-ask-the-ground-a-question-en/geotechnical-audiobook-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1OwYkVARWpCzMI1n5NLkOej4WugT_P2DB/view?usp=drivesdk"
     }
   ]
 }
