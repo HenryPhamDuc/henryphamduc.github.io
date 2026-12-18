@@ -218,6 +218,36 @@
       "archive_mp3": "https://archive.org/download/alex-process-control-pressure-vi/process-podcast-s1e4-pressure-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1x2OrhKcSPKWeleiWczd80fN8KxQnQL3v/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3445206"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 1,
+      "episode": 3,
+      "lang": "en",
+      "title": "Baseline Day, the Day the Future Is Judged",
+      "duration": "5 min",
+      "rss_season": 2,
+      "rss_episode": 8,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s1e3-en",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e3-en/geotechnical-podcast-s1e3-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1sUk_U2awr0yDMALQkJasFFYR5hiWekVD/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3445667"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 1,
+      "episode": 4,
+      "lang": "vi",
+      "title": "Ngày lấy số đo nền, ngày tương lai bị phán xét",
+      "duration": "5 min",
+      "rss_season": 2,
+      "rss_episode": 9,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s1e4-vi",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e4-vi/geotechnical-podcast-s1e4-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/16YgTWMOFrlu2ho-vhIyGrYKvKK7Rz7a7/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3445670"
     }
   ]
 }
