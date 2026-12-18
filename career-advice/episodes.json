@@ -158,6 +158,36 @@
       "archive_url": "https://archive.org/details/alex-geotechnical-ask-the-ground-a-question-en",
       "archive_mp3": "https://archive.org/download/alex-geotechnical-ask-the-ground-a-question-en/geotechnical-audiobook-en.mp3",
       "drive_url": "https://drive.google.com/file/d/1OwYkVARWpCzMI1n5NLkOej4WugT_P2DB/view?usp=drivesdk"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 1,
+      "episode": 1,
+      "lang": "en",
+      "title": "The Gate Meeting: Earning the Next Tranche",
+      "duration": "9 min",
+      "rss_season": 2,
+      "rss_episode": 4,
+      "status": "pending-rss-signin",
+      "archive_url": "https://archive.org/details/alex-probizintel-the-gate-meeting-en",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-the-gate-meeting-en/probizintel-podcast-s1e1-the-gate-meeting-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1TqPZNFBIavWEEkMFz36rVz7V58Uu-hAN/view?usp=drivesdk"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 1,
+      "episode": 2,
+      "lang": "vi",
+      "title": "Cuộc họp cổng: giành đợt vốn tiếp theo",
+      "duration": "10 min",
+      "rss_season": 2,
+      "rss_episode": 5,
+      "status": "pending-rss-signin",
+      "archive_url": "https://archive.org/details/alex-probizintel-the-gate-meeting-vi",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-the-gate-meeting-vi/probizintel-podcast-s1e2-the-gate-meeting-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1G75fN8GP6Gfx9MGNeFpBlzS9K5JWjJC9/view?usp=drivesdk"
     }
   ]
 }
