@@ -262,6 +262,36 @@
       "archive_url": "https://archive.org/details/alex-geotechnical-ask-the-ground-a-question-vi",
       "archive_mp3": "https://archive.org/download/alex-geotechnical-ask-the-ground-a-question-vi/geotechnical-audiobook-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1WWDV8jELlZCdm-aSGz_00VxNaaNCC-Ia/view?usp=drivesdk"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 1,
+      "episode": 3,
+      "lang": "en",
+      "title": "Manual or CNC: Earn the Right to Automate",
+      "duration": "4 min",
+      "rss_season": 3,
+      "rss_episode": 1,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s1e3-manual-or-cnc-en",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e3-manual-or-cnc-en/machine-podcast-s1e3-manual-or-cnc-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1uG_mfeu54bgc6Kkt5wLSkLQHuPE6QQi1/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3446851"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 1,
+      "episode": 4,
+      "lang": "vi",
+      "title": "Thủ công hay CNC: Xứng đáng rồi mới tự động hóa",
+      "duration": "3 min",
+      "rss_season": 3,
+      "rss_episode": 2,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s1e4-thu-cong-hay-cnc-vi",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e4-thu-cong-hay-cnc-vi/machine-podcast-s1e4-thu-cong-hay-cnc-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1L9-6Fx4fUJAouu8031sRKZCYuct-v8z3/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3446856"
     }
   ]
 }
