@@ -322,6 +322,36 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-interface-managers-vi/probizintel-podcast-s1e4-interface-managers-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1jnIjwGg1RuXhZKM2kRQ0NCqTuV_Y_gC9/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3447380"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 1,
+      "episode": 5,
+      "lang": "en",
+      "title": "Temperature: The Most Common Loop",
+      "duration": "9 min",
+      "rss_season": 3,
+      "rss_episode": 5,
+      "archive_url": "https://archive.org/details/alex-process-control-temperature-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-temperature-en/process-podcast-s1e5-temperature-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1aAvw-22iU9k5WN1jFzBIKD1MvmYUKvnH/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3447911"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 1,
+      "episode": 6,
+      "lang": "vi",
+      "title": "Nhiệt độ: vòng lặp phổ biến nhất",
+      "duration": "10 min",
+      "rss_season": 3,
+      "rss_episode": 6,
+      "archive_url": "https://archive.org/details/alex-process-control-temperature-vi",
+      "archive_mp3": "https://archive.org/download/alex-process-control-temperature-vi/process-podcast-s1e6-temperature-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1WixHo5FRqVMJNH8k_bTtbWcjmOCS3pmV/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3447935"
     }
   ]
 }
