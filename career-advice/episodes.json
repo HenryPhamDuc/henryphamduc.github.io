@@ -23,7 +23,7 @@
       "name_vi": "ProBizIntel: Sự nghiệp công nghiệp nặng",
       "portal": "https://probizintel.github.io/",
       "rss_feed": "https://media.rss.com/mot-doi-chuyen-ong/feed.xml",
-      "status": "in-production"
+      "status": "live"
     },
     {
       "slug": "process-control",
@@ -292,6 +292,36 @@
       "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e4-thu-cong-hay-cnc-vi/machine-podcast-s1e4-thu-cong-hay-cnc-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1L9-6Fx4fUJAouu8031sRKZCYuct-v8z3/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3446856"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 1,
+      "episode": 3,
+      "lang": "en",
+      "title": "Interface Managers: Where Packages Meet",
+      "duration": "9 min",
+      "rss_season": 3,
+      "rss_episode": 3,
+      "archive_url": "https://archive.org/details/alex-probizintel-interface-managers-en",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-interface-managers-en/probizintel-podcast-s1e3-interface-managers-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1674cjLu-cPCXyt-A38R2NuM2PPL6MJ_r/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3447373"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 1,
+      "episode": 4,
+      "lang": "vi",
+      "title": "Quản lý giao diện: nơi các gói thầu gặp nhau",
+      "duration": "10 min",
+      "rss_season": 3,
+      "rss_episode": 4,
+      "archive_url": "https://archive.org/details/alex-probizintel-interface-managers-vi",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-interface-managers-vi/probizintel-podcast-s1e4-interface-managers-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1jnIjwGg1RuXhZKM2kRQ0NCqTuV_Y_gC9/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3447380"
     }
   ]
 }
