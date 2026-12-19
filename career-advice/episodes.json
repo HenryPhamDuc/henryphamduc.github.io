@@ -248,6 +248,20 @@
       "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e4-vi/geotechnical-podcast-s1e4-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/16YgTWMOFrlu2ho-vhIyGrYKvKK7Rz7a7/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3445670"
+    },
+    {
+      "show": "geotechnical",
+      "type": "audiobook",
+      "book": 2,
+      "lang": "vi",
+      "title": "Hỏi Mặt Đất Một Câu Hỏi: Hướng dẫn nghề quan trắc địa kỹ thuật cho kỹ sư trẻ",
+      "duration": "56 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3445968",
+      "rss_season": 2,
+      "rss_episode": 10,
+      "archive_url": "https://archive.org/details/alex-geotechnical-ask-the-ground-a-question-vi",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-ask-the-ground-a-question-vi/geotechnical-audiobook-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1WWDV8jELlZCdm-aSGz_00VxNaaNCC-Ia/view?usp=drivesdk"
     }
   ]
 }
