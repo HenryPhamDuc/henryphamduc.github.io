@@ -366,6 +366,36 @@
       "archive_mp3": "https://archive.org/download/alex-machine-audiobook-01-build-your-own-cnc-en/machine-audiobook-01-build-your-own-cnc-en.mp3",
       "drive_url": "https://drive.google.com/file/d/14u_QC-R9DAsGXOXLaHFk4wccuQilTINQ/view",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3448215"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 1,
+      "episode": 5,
+      "lang": "en",
+      "title": "The Bend in the Profile, Where the Shear Lives",
+      "duration": "4 min",
+      "rss_season": 3,
+      "rss_episode": 8,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s1e5-en",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e5-en/geotechnical-podcast-s1e5-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1E0MkGK38rvV0VETxsNS1SJ0SRKk7OgEz/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3449101"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 1,
+      "episode": 6,
+      "lang": "vi",
+      "title": "Chỗ gập trong biểu đồ, nơi mặt trượt sống",
+      "duration": "4 min",
+      "rss_season": 3,
+      "rss_episode": 9,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s1e6-vi",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e6-vi/geotechnical-podcast-s1e6-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/10C-EcgxtZR6_HQQGCZOlX6NhC4QBQ7uo/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3449108"
     }
   ]
 }
