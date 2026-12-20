@@ -426,6 +426,36 @@
       "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e6-dung-sai-vi/machine-podcast-s1e6-dung-sai-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1hS1KawVs_a-GOc5K9NdOhZNtBBqimYcX/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3449628"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 1,
+      "episode": 5,
+      "lang": "en",
+      "title": "Operators, AI and Trust",
+      "duration": "9 min",
+      "rss_season": 4,
+      "rss_episode": 2,
+      "archive_url": "https://archive.org/details/alex-probizintel-operators-ai-and-trust-en",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-operators-ai-and-trust-en/probizintel-podcast-s1e5-operators-ai-and-trust-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/11kwAk44NF93y4z6vDRIhfRRCpZzjH-QX/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3450092"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 1,
+      "episode": 6,
+      "lang": "vi",
+      "title": "Người vận hành, trí tuệ nhân tạo và niềm tin",
+      "duration": "10 min",
+      "rss_season": 4,
+      "rss_episode": 3,
+      "archive_url": "https://archive.org/details/alex-probizintel-operators-ai-and-trust-vi",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-operators-ai-and-trust-vi/probizintel-podcast-s1e6-operators-ai-and-trust-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1PT7oYekv2k2iRWvTnQ128Y1CmO7y2pi_/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3450099"
     }
   ]
 }
