@@ -352,6 +352,20 @@
       "archive_mp3": "https://archive.org/download/alex-process-control-temperature-vi/process-podcast-s1e6-temperature-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1WixHo5FRqVMJNH8k_bTtbWcjmOCS3pmV/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3447935"
+    },
+    {
+      "show": "machine",
+      "type": "audiobook",
+      "book": 1,
+      "lang": "en",
+      "title": "Build Your Own CNC Machine: Learn the Machine by Building It",
+      "duration": "7 min",
+      "rss_season": 3,
+      "rss_episode": 7,
+      "archive_url": "https://archive.org/details/alex-machine-audiobook-01-build-your-own-cnc-en",
+      "archive_mp3": "https://archive.org/download/alex-machine-audiobook-01-build-your-own-cnc-en/machine-audiobook-01-build-your-own-cnc-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/14u_QC-R9DAsGXOXLaHFk4wccuQilTINQ/view",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3448215"
     }
   ]
 }
