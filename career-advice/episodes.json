@@ -500,6 +500,36 @@
       "archive_url": "https://archive.org/details/alex-process-control-flow-vi",
       "archive_mp3": "https://archive.org/download/alex-process-control-flow-vi/process-podcast-s1e8-flow-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1c6XIHFyqMxq39fAcbz1En1GrbRiZQIOu/view?usp=drivesdk"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 1,
+      "episode": 7,
+      "lang": "en",
+      "title": "Water Underground, the Piezometer's Patience",
+      "duration": "4 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3454364",
+      "rss_season": 4,
+      "rss_episode": 7,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s1e7-en",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e7-en/geotechnical-podcast-s1e7-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/12vGpwWtTSEpUI_iqg7-6yfJU-9FcD2Ww/view?usp=drivesdk"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 1,
+      "episode": 8,
+      "lang": "vi",
+      "title": "Nước dưới đất, sự kiên nhẫn của áp kế",
+      "duration": "4 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3454378",
+      "rss_season": 4,
+      "rss_episode": 8,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s1e8-vi",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e8-vi/geotechnical-podcast-s1e8-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1OXB43UcKDVQnM3BLwD7mhbVWO3eRqY9L/view?usp=drivesdk"
     }
   ]
 }
