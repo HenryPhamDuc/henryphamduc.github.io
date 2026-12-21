@@ -530,6 +530,36 @@
       "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s1e8-vi",
       "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e8-vi/geotechnical-podcast-s1e8-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1OXB43UcKDVQnM3BLwD7mhbVWO3eRqY9L/view?usp=drivesdk"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 1,
+      "episode": 7,
+      "lang": "en",
+      "title": "Fixtures Decide Accuracy Before Cutting Starts",
+      "duration": "4 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3455039",
+      "rss_season": 4,
+      "rss_episode": 9,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s1e7-fixtures-en",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e7-fixtures-en/machine-podcast-s1e7-fixtures-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1ZVRWDte7yN6_gm9YySLL16QPDoA6_zEC/view?usp=drivesdk"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 1,
+      "episode": 8,
+      "lang": "vi",
+      "title": "Đồ gá quyết định độ chính xác trước khi cắt",
+      "duration": "3 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3455043",
+      "rss_season": 4,
+      "rss_episode": 10,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s1e8-do-ga-vi",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e8-do-ga-vi/machine-podcast-s1e8-do-ga-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1ATMnZsYiXBu7kUjrlqS_rz4WzBL9NVzy/view?usp=drivesdk"
     }
   ]
 }
