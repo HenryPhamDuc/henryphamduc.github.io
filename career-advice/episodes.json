@@ -456,6 +456,20 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-operators-ai-and-trust-vi/probizintel-podcast-s1e6-operators-ai-and-trust-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1PT7oYekv2k2iRWvTnQ128Y1CmO7y2pi_/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3450099"
+    },
+    {
+      "show": "machine",
+      "type": "audiobook",
+      "book": 2,
+      "lang": "vi",
+      "title": "Tự chế máy CNC: Học máy từ gốc rễ",
+      "duration": "7 min",
+      "rss_season": 4,
+      "rss_episode": 4,
+      "archive_url": "https://archive.org/details/alex-machine-audiobook-02-tu-che-may-cnc-vi",
+      "archive_mp3": "https://archive.org/download/alex-machine-audiobook-02-tu-che-may-cnc-vi/machine-audiobook-02-tu-che-may-cnc-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1AzbX7uiGbegvblie62rM3BTSrvTh7ggS/view",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3450519"
     }
   ]
 }
