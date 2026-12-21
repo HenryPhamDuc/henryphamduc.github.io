@@ -470,6 +470,36 @@
       "archive_mp3": "https://archive.org/download/alex-machine-audiobook-02-tu-che-may-cnc-vi/machine-audiobook-02-tu-che-may-cnc-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1AzbX7uiGbegvblie62rM3BTSrvTh7ggS/view",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3450519"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 1,
+      "episode": 7,
+      "lang": "en",
+      "title": "Flow: The Hardest Variable to Measure Well",
+      "duration": "9 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3452717",
+      "rss_season": 4,
+      "rss_episode": 5,
+      "archive_url": "https://archive.org/details/alex-process-control-flow-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-flow-en/process-podcast-s1e7-flow-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1wkFw4_7yMNopMetZ_q6dP2M4KyIAEZPo/view?usp=drivesdk"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 1,
+      "episode": 8,
+      "lang": "vi",
+      "title": "Lưu lượng: biến khó đo tốt nhất",
+      "duration": "10 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3452728",
+      "rss_season": 4,
+      "rss_episode": 6,
+      "archive_url": "https://archive.org/details/alex-process-control-flow-vi",
+      "archive_mp3": "https://archive.org/download/alex-process-control-flow-vi/process-podcast-s1e8-flow-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1c6XIHFyqMxq39fAcbz1En1GrbRiZQIOu/view?usp=drivesdk"
     }
   ]
 }
