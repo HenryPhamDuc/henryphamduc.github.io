@@ -560,6 +560,20 @@
       "archive_url": "https://archive.org/details/alex-machine-podcast-s1e8-do-ga-vi",
       "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e8-do-ga-vi/machine-podcast-s1e8-do-ga-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1ATMnZsYiXBu7kUjrlqS_rz4WzBL9NVzy/view?usp=drivesdk"
+    },
+    {
+      "show": "probizintel",
+      "type": "audiobook",
+      "book": 1,
+      "lang": "en",
+      "title": "Heavy Industry Careers: A Young Engineer's Guide to Projects, Plants and Capital",
+      "duration": "72 min",
+      "rss_season": 5,
+      "rss_episode": 1,
+      "archive_url": "https://archive.org/details/alex-probizintel-heavy-industry-careers-en",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-heavy-industry-careers-en/probizintel-audiobook-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1K4PWHA9MEHwus8x28oeMjcVUbMYc_Evo/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3455463"
     }
   ]
 }
