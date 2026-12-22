@@ -574,6 +574,36 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-heavy-industry-careers-en/probizintel-audiobook-en.mp3",
       "drive_url": "https://drive.google.com/file/d/1K4PWHA9MEHwus8x28oeMjcVUbMYc_Evo/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3455463"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 1,
+      "episode": 7,
+      "lang": "en",
+      "title": "Your Portfolio at the Interface",
+      "duration": "8 min",
+      "rss_season": 5,
+      "rss_episode": 2,
+      "archive_url": "https://archive.org/details/alex-probizintel-your-portfolio-at-the-interface-en",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-your-portfolio-at-the-interface-en/probizintel-podcast-s1e7-your-portfolio-at-the-interface-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/11adok09AGOi3VNYdYeVzu-rHqa0NfWFP/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3458285"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 1,
+      "episode": 8,
+      "lang": "vi",
+      "title": "Danh mục của bạn tại giao diện",
+      "duration": "9 min",
+      "rss_season": 5,
+      "rss_episode": 3,
+      "archive_url": "https://archive.org/details/alex-probizintel-your-portfolio-at-the-interface-vi",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-your-portfolio-at-the-interface-vi/probizintel-podcast-s1e8-your-portfolio-at-the-interface-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1MxGTUb6iKnOpwltuYzJpQRZG24j3CEdo/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3458293"
     }
   ]
 }
