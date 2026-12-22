@@ -604,6 +604,66 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-your-portfolio-at-the-interface-vi/probizintel-podcast-s1e8-your-portfolio-at-the-interface-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1MxGTUb6iKnOpwltuYzJpQRZG24j3CEdo/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3458293"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 1,
+      "episode": 9,
+      "lang": "en",
+      "title": "Level: Knowing What Is in the Tank",
+      "duration": "9 min",
+      "rss_season": 5,
+      "rss_episode": 4,
+      "archive_url": "https://archive.org/details/alex-process-control-level-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-level-en/process-podcast-s1e9-level-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1nUAnJvSVBXo6GlWOxoKC_U1e4ZL9mIX8/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3458914"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 1,
+      "episode": 10,
+      "lang": "vi",
+      "title": "Mức: biết trong bồn có gì",
+      "duration": "10 min",
+      "rss_season": 5,
+      "rss_episode": 5,
+      "archive_url": "https://archive.org/details/alex-process-control-level-vi",
+      "archive_mp3": "https://archive.org/download/alex-process-control-level-vi/process-podcast-s1e10-level-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1Wk3mbGMsxEioJXBL-C4nmf9cZxxap4Fl/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3458926"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 1,
+      "episode": 9,
+      "lang": "en",
+      "title": "Settlement Is a Rate, Not a Number",
+      "duration": "4 min",
+      "rss_season": 5,
+      "rss_episode": 6,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s1e9-en",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e9-en/geotechnical-podcast-s1e9-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1wWojvEz8SqOCyvkKadd7UWUEsHAnPJb-/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3459487"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 1,
+      "episode": 10,
+      "lang": "vi",
+      "title": "Lún là một tốc độ, không phải một con số",
+      "duration": "4 min",
+      "rss_season": 5,
+      "rss_episode": 7,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s1e10-vi",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s1e10-vi/geotechnical-podcast-s1e10-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/181zDZ3TraUzrvifD5CMFefjJyIRLj6dW/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3459492"
     }
   ]
 }
