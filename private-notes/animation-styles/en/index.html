@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Animation Styles — Private Notes</title><style>
+*{box-sizing:border-box}body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:#0c0d0f;color:#ece7df;line-height:1.6;margin:0}
+.wrap{max-width:980px;margin:auto;padding:32px 20px 60px}a{color:#e8c07d}h1{font-size:2rem;margin:.2em 0}.sub{color:#b8b0a2}
+.stage{position:relative;height:280px;border:1px solid #333;border-radius:18px;background:radial-gradient(circle at 50% 35%,#24303a,#101418 70%);overflow:hidden;display:grid;place-items:center;margin:20px 0}
+.actor{width:120px;height:120px;display:grid;place-items:center;font-size:64px;will-change:transform,opacity}
+.actor .ball{width:92px;height:92px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4ffb0,#c6e64a 55%,#7aa51f);position:relative;box-shadow:0 18px 35px #0009}
+.actor .ball:before,.actor .ball:after{content:"";position:absolute;inset:8px;border:3px solid #fff9;border-radius:50%;border-left-color:transparent;border-right-color:transparent;transform:rotate(35deg)}
+.actor .ball:after{transform:rotate(-55deg)}
+.caption{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#d8cfbc;font-weight:600}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;border:1px solid #333;border-radius:14px;padding:14px;margin:14px 0;background:#14161a}
+button,select{background:#1e2229;color:#ece7df;border:1px solid #444;border-radius:10px;padding:9px 14px;cursor:pointer;font:inherit}
+button:hover,button.on{border-color:#e8c07d;color:#e8c07d}label{color:#b8b0a2;font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:18px}
+.card{border:1px solid #333;border-radius:14px;padding:14px;background:#14161a;cursor:pointer;text-align:left;width:100%}
+.card h3{margin:.4em 0 .2em;font-size:1rem}.card p{color:#b8b0a2;font-size:.88rem;margin:0}
+.mini{height:86px;display:grid;place-items:center;background:#0f1216;border-radius:10px;overflow:hidden}
+.dot{width:44px;height:44px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9b8,#e8c07d 60%,#9a7434)}
+.bars{display:flex;gap:4px;align-items:flex-end;height:56px}.bars i{width:7px;background:#7fd4c1;border-radius:3px;animation:wave 1s ease-in-out infinite alternate}
+.bars i:nth-child(2){animation-delay:.12s}.bars i:nth-child(3){animation-delay:.24s}.bars i:nth-child(4){animation-delay:.36s}.bars i:nth-child(5){animation-delay:.48s}.bars i:nth-child(6){animation-delay:.6s}.bars i:nth-child(7){animation-delay:.72s}
+pre{background:#0a0b0d;border:1px solid #2c2c2c;border-radius:12px;padding:14px;overflow:auto;font-size:.82rem;color:#cfe8d8;white-space:pre-wrap}
+@keyframes fadeRise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+@keyframes slideIn{from{opacity:0;transform:translateX(-180px)}to{opacity:1;transform:none}}
+@keyframes bounceDrop{0%{transform:translateY(-110px)}55%{transform:translateY(58px) scale(1.08,.86)}75%{transform:translateY(10px)}100%{transform:translateY(58px)}}
+@keyframes pulseGlow{0%,100%{transform:scale(1);filter:drop-shadow(0 0 0 #e8c07d00)}50%{transform:scale(1.14);filter:drop-shadow(0 0 26px #e8c07dcc)}}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+@keyframes wave{from{height:12px}to{height:54px}}
+@keyframes drawLine{to{stroke-dashoffset:0}}
+@keyframes kenBurns{from{transform:scale(1) translate(0,0)}to{transform:scale(1.35) translate(-4%,3%)}}
+@keyframes floatDrift{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-22px) rotate(2deg)}}
+@keyframes shakeIt{0%,100%{transform:none}20%{transform:translateX(-12px)}40%{transform:translateX(12px)}60%{transform:translateX(-8px)}80%{transform:translateX(8px)}}
+@keyframes flipCard{from{transform:perspective(600px) rotateY(0)}to{transform:perspective(600px) rotateY(360deg)}}
+@keyframes typeReveal{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.a-fade{animation:fadeRise var(--d,1.6s) var(--e,ease) infinite alternate}
+.a-slide{animation:slideIn var(--d,1.6s) var(--e,ease) infinite alternate}
+.a-bounce{animation:bounceDrop var(--d,1.6s) var(--e,ease) infinite alternate}
+.a-pulse{animation:pulseGlow var(--d,1.6s) var(--e,ease-in-out) infinite}
+.a-spin{animation:spinSlow var(--d,4s) linear infinite}
+.a-ken{animation:kenBurns var(--d,5s) var(--e,ease-in-out) infinite alternate}
+.a-float{animation:floatDrift var(--d,3s) var(--e,ease-in-out) infinite}
+.a-shake{animation:shakeIt var(--d,.7s) var(--e,ease) infinite}
+.a-flip{animation:flipCard var(--d,2.4s) var(--e,ease-in-out) infinite}
+.a-type{animation:typeReveal var(--d,2s) steps(18) infinite alternate}
+svg.draw path{stroke-dasharray:320;stroke-dashoffset:320;animation:drawLine 2.4s ease forwards infinite alternate}
+.paused *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head>
+<body><main class="wrap"><p><a href="../../">Private Notes</a> · <a href="../vi/">Tiếng Việt</a></p>
+<h1>Animation Styles</h1><p class="sub">A small private studio: pick a style, tune speed and easing on the stage, then copy the CSS into any page or video card.</p>
+<div class="stage" id="stage"><div class="actor" id="actor"><div class="ball"></div></div><div class="caption" id="caption">Bounce Drop</div></div>
+<div class="controls"><button id="play">Pause</button><button id="replay">Replay</button>
+<label>Speed <input type="range" id="speed" min="0.4" max="3" step="0.1" value="1"> <span id="speedv">1.0x</span></label>
+<label>Easing <select id="easing"><option>ease</option><option>ease-in-out</option><option>ease-out</option><option>linear</option><option>cubic-bezier(.2,1.6,.4,1)</option></select></label>
+<button id="copy">Copy CSS</button></div>
+<pre id="code"></pre>
+<div class="grid"><button class="card" data-k="fade" data-name="Fade Rise" data-code="animation: fadeRise 1.6s ease both;"><div class="mini"><div class="dot a-fade"></div></div><h3>Fade Rise</h3><p>Titles and cards entering softly.</p></button><button class="card" data-k="slide" data-name="Slide In" data-code="animation: slideIn 1.6s ease both;"><div class="mini"><div class="dot a-slide"></div></div><h3>Slide In</h3><p>Panels arriving from the side.</p></button><button class="card" data-k="bounce" data-name="Bounce Drop" data-code="animation: bounceDrop 1.6s ease infinite alternate;"><div class="mini"><div class="dot a-bounce"></div></div><h3>Bounce Drop</h3><p>A tennis ball landing with squash.</p></button><button class="card" data-k="pulse" data-name="Pulse Glow" data-code="animation: pulseGlow 1.6s ease-in-out infinite;"><div class="mini"><div class="dot a-pulse"></div></div><h3>Pulse Glow</h3><p>Call to action, recording light.</p></button><button class="card" data-k="spin" data-name="Slow Spin" data-code="animation: spinSlow 4s linear infinite;"><div class="mini"><svg class="a-spin" width="64" height="64" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#ece7df"/><path d="M50 4a46 46 0 0 1 0 92 23 23 0 0 1 0-46 23 23 0 0 0 0-46z" fill="#17191d"/><circle cx="50" cy="27" r="7" fill="#17191d"/><circle cx="50" cy="73" r="7" fill="#ece7df"/></svg></div><h3>Slow Spin</h3><p>Yin-yang, wheels, loading marks.</p></button><button class="card" data-k="wave" data-name="Spectrum Wave" data-code="animation: wave 1s ease-in-out infinite alternate;"><div class="mini"><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><h3>Spectrum Wave</h3><p>Audio bars for the player.</p></button><button class="card" data-k="draw" data-name="Line Draw" data-code="stroke-dasharray:320; animation: drawLine 2.4s ease forwards;"><div class="mini"><svg class="draw" width="150" height="70" viewBox="0 0 150 70"><path d="M8 58 C45 8, 80 66, 142 18" fill="none" stroke="#e8c07d" stroke-width="4" stroke-linecap="round"/></svg></div><h3>Line Draw</h3><p>Routes, signatures, diagrams.</p></button><button class="card" data-k="ken" data-name="Ken Burns Zoom" data-code="animation: kenBurns 5s ease-in-out infinite alternate;"><div class="mini"><div class="dot a-ken"></div></div><h3>Ken Burns Zoom</h3><p>Slow photo movement in videos.</p></button><button class="card" data-k="float" data-name="Float Drift" data-code="animation: floatDrift 3s ease-in-out infinite;"><div class="mini"><div class="dot a-float"></div></div><h3>Float Drift</h3><p>Gentle idle motion for heroes.</p></button><button class="card" data-k="shake" data-name="Shake Alert" data-code="animation: shakeIt .7s ease;"><div class="mini"><div class="dot a-shake"></div></div><h3>Shake Alert</h3><p>Errors and attention, used sparingly.</p></button><button class="card" data-k="flip" data-name="Flip Card" data-code="animation: flipCard 2.4s ease-in-out infinite;"><div class="mini"><div class="dot a-flip"></div></div><h3>Flip Card</h3><p>Covers turning to reveal the back.</p></button><button class="card" data-k="type" data-name="Type Reveal" data-code="animation: typeReveal 2s steps(18) both;"><div class="mini"><div class="a-type" style="font-weight:700;font-size:1.15rem;white-space:nowrap">Animation Styles</div></div><h3>Type Reveal</h3><p>Headlines appearing letter by letter.</p></button></div>
+<p class="sub">Twelve presets, pure CSS and SVG, no library. Reduced-motion visitors see still frames automatically.</p></main>
+<script>
+const actor=document.getElementById('actor'),cap=document.getElementById('caption'),code=document.getElementById('code'),stage=document.getElementById('stage');
+let cur='bounce',curCode='';
+function apply(k,name,c){cur=k;curCode=c;cap.textContent=name;actor.className='actor';void actor.offsetWidth;actor.classList.add('a-'+k);code.textContent='.my-element {\n  '+c+'\n}';document.querySelectorAll('.card').forEach(x=>x.classList.toggle('on',x.dataset.k===k));}
+document.querySelectorAll('.card').forEach(x=>x.onclick=()=>apply(x.dataset.k,x.dataset.name,x.dataset.code));
+const first=document.querySelector('[data-k="bounce"]');apply('bounce',first.dataset.name,first.dataset.code);
+document.getElementById('play').onclick=e=>{stage.classList.toggle('paused');e.target.textContent=stage.classList.contains('paused')?'Play':'Pause';};
+document.getElementById('replay').onclick=()=>apply(cur,cap.textContent,curCode);
+document.getElementById('speed').oninput=e=>{document.getElementById('speedv').textContent=(+e.target.value).toFixed(1)+'x';actor.style.setProperty('--d',(1.6/e.target.value)+'s');apply(cur,cap.textContent,curCode);};
+document.getElementById('easing').onchange=e=>{actor.style.setProperty('--e',e.target.value);apply(cur,cap.textContent,curCode);};
+document.getElementById('copy').onclick=async e=>{try{await navigator.clipboard.writeText(code.textContent);e.target.textContent='Copied';setTimeout(()=>e.target.textContent='Copy CSS',1600);}catch(_ ){}};
+</script></body></html>
