@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /giapha/
+Disallow: /private-notes/
 Sitemap: https://henryphamduc.github.io/sitemap.xml
