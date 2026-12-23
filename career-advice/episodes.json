@@ -738,6 +738,36 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-reading-a-balance-sheet-like-an-engineer-vi/probizintel-podcast-s1e10-reading-a-balance-sheet-like-an-engineer-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1iME3_oUKgFLlhrv56o5tnRf4DSvdwwrx/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3461939"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 2,
+      "episode": 1,
+      "lang": "en",
+      "title": "Analytical: Measuring Quality Directly",
+      "duration": "9 min",
+      "rss_season": 6,
+      "rss_episode": 7,
+      "archive_url": "https://archive.org/details/alex-process-control-analytical-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-analytical-en/process-podcast-s2e1-analytical-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1cCSdm-ikxzx3TBeYsewtlFS-4V1HyGMd/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3462448"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 2,
+      "episode": 2,
+      "lang": "vi",
+      "title": "Phân tích: đo chất lượng trực tiếp",
+      "duration": "10 min",
+      "rss_season": 6,
+      "rss_episode": 8,
+      "archive_url": "https://archive.org/details/alex-process-control-analytical-vi",
+      "archive_mp3": "https://archive.org/download/alex-process-control-analytical-vi/process-podcast-s2e2-analytical-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1NGDlgoDNbQYAlecbpog8S_v3eAqOmVP6/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3462463"
     }
   ]
 }
