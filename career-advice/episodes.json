@@ -708,6 +708,36 @@
       "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e10-che-do-cat-vi/machine-podcast-s1e10-che-do-cat-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1tjLOCXQ19Dua-R5yNpvYyJ-0Y50DCBJw/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3461372"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 1,
+      "episode": 9,
+      "lang": "en",
+      "title": "Reading a Balance Sheet Like an Engineer",
+      "duration": "9 min",
+      "rss_season": 6,
+      "rss_episode": 5,
+      "archive_url": "https://archive.org/details/alex-probizintel-reading-a-balance-sheet-like-an-engineer-en",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-reading-a-balance-sheet-like-an-engineer-en/probizintel-podcast-s1e9-reading-a-balance-sheet-like-an-engineer-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1JPz5OuuYdeTrM0iSD5BawsuBUmzDaOlc/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3461930"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 1,
+      "episode": 10,
+      "lang": "vi",
+      "title": "Đọc bảng cân đối như một kỹ sư",
+      "duration": "9 min",
+      "rss_season": 6,
+      "rss_episode": 6,
+      "archive_url": "https://archive.org/details/alex-probizintel-reading-a-balance-sheet-like-an-engineer-vi",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-reading-a-balance-sheet-like-an-engineer-vi/probizintel-podcast-s1e10-reading-a-balance-sheet-like-an-engineer-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1iME3_oUKgFLlhrv56o5tnRf4DSvdwwrx/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3461939"
     }
   ]
 }
