@@ -678,6 +678,36 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-heavy-industry-careers-vi/probizintel-audiobook-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1kg9wN-GEAwA-Ce3E3LfkEAmO1brLp9Mf/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3459898"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 1,
+      "episode": 9,
+      "lang": "en",
+      "title": "Cutting Parameters: Speed, Feed, Depth, Heat",
+      "duration": "4 min",
+      "rss_season": 5,
+      "rss_episode": 9,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s1e9-cutting-parameters-en",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e9-cutting-parameters-en/machine-podcast-s1e9-cutting-parameters-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1LKhwIsD9FoJ1VDO6JBf-zOkd_pgFYZHQ/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3461365"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 1,
+      "episode": 10,
+      "lang": "vi",
+      "title": "Chế độ cắt: Tốc độ, lượng tiến, chiều sâu và nhiệt",
+      "duration": "4 min",
+      "rss_season": 5,
+      "rss_episode": 10,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s1e10-che-do-cat-vi",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s1e10-che-do-cat-vi/machine-podcast-s1e10-che-do-cat-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1tjLOCXQ19Dua-R5yNpvYyJ-0Y50DCBJw/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3461372"
     }
   ]
 }
