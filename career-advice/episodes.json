@@ -915,6 +915,36 @@
       "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e2-nam-mo-dun-vi/machine-podcast-s2e2-nam-mo-dun-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1z1_GUx9lYcUh_EMyu4dIpJWEr6PmtgOP/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3465689"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 2,
+      "episode": 1,
+      "lang": "en",
+      "title": "Unit Economics at the Plant Gate",
+      "duration": "9 min",
+      "rss_season": 7,
+      "rss_episode": 4,
+      "archive_url": "https://archive.org/details/alex-probizintel-unit-economics-at-the-plant-gate-en",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-unit-economics-at-the-plant-gate-en/probizintel-podcast-s2e1-unit-economics-at-the-plant-gate-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1VD05z4C7UVZVT3flj4J66KM6PV-lkwxH/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3466209"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 2,
+      "episode": 2,
+      "lang": "vi",
+      "title": "Kinh tế đơn vị tại cổng nhà máy",
+      "duration": "9 min",
+      "rss_season": 7,
+      "rss_episode": 5,
+      "archive_url": "https://archive.org/details/alex-probizintel-unit-economics-at-the-plant-gate-vi",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-unit-economics-at-the-plant-gate-vi/probizintel-podcast-s2e2-unit-economics-at-the-plant-gate-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1WwdoYRI6DbmWkDOQG2wekQjWafefEsLp/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3466213"
     }
   ]
 }

@@ -6,8 +6,16 @@
 <atom:link href="https://henryphamduc.github.io/career-advice/feed-vi.xml" rel="self" type="application/rss+xml"/>
 <description>Podcast và sách nói hướng nghiệp từ bốn cổng kỹ thuật: Địa kỹ thuật, Chế tạo máy, ProBizIntel và Điều khiển quá trình.</description>
 <language>vi</language>
-<itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261224_191421_fd1d5a11f07c19d4b426bf4deca40367.jpg"/>
+<itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261224_231735_868ed938bdef0784af27eab8f498b35b.jpg"/>
 <itunes:explicit>false</itunes:explicit>
+<item>
+<title>ProBizIntel: Sự nghiệp công nghiệp nặng — Podcast S2E2: Kinh tế đơn vị tại cổng nhà máy</title>
+<link>https://rss.com/podcasts/mot-doi-chuyen-ong/3466213</link><guid isPermaLink="true">https://rss.com/podcasts/mot-doi-chuyen-ong/3466213</guid>
+<pubDate>Thu, 24 Dec 2026 23:17:35 GMT</pubDate>
+<description>ProBizIntel: Sự nghiệp công nghiệp nặng — Podcast S2E2: Kinh tế đơn vị tại cổng nhà máy</description>
+<enclosure url="https://archive.org/download/alex-probizintel-unit-economics-at-the-plant-gate-vi/probizintel-podcast-s2e2-unit-economics-at-the-plant-gate-vi.mp3" length="22693485" type="audio/mpeg"/>
+<itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261224_231735_868ed938bdef0784af27eab8f498b35b.jpg"/>
+</item>
 <item>
 <title>Cẩm Nang Nghề Chế Tạo Máy — Podcast S2E2: Một nền tảng, năm hướng</title>
 <link>https://rss.com/podcasts/mot-doi-chuyen-ong/3465689</link><guid isPermaLink="true">https://rss.com/podcasts/mot-doi-chuyen-ong/3465689</guid>

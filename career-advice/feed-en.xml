@@ -6,8 +6,16 @@
 <atom:link href="https://henryphamduc.github.io/career-advice/feed-en.xml" rel="self" type="application/rss+xml"/>
 <description>Career-coaching podcasts and audiobooks from four engineering portals: Geotechnical, Machine Building, ProBizIntel and Process Control.</description>
 <language>en</language>
-<itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261224_191037_b7d2e5b1a5a3c1a7db4a04e63a5eac1c.jpg"/>
+<itunes:image href="https://media.rss.com/mot-doi-chuyen-ong/2026_12_24_23_14_36_0da4b1d0-9a1d-44c9-90fa-24b4d39c4e5e.jpg"/>
 <itunes:explicit>false</itunes:explicit>
+<item>
+<title>ProBizIntel: Heavy Industry Careers — Podcast S2E1: Unit Economics at the Plant Gate</title>
+<link>https://rss.com/podcasts/mot-doi-chuyen-ong/3466209</link><guid isPermaLink="true">https://rss.com/podcasts/mot-doi-chuyen-ong/3466209</guid>
+<pubDate>Thu, 24 Dec 2026 23:14:36 GMT</pubDate>
+<description>ProBizIntel: Heavy Industry Careers — Podcast S2E1: Unit Economics at the Plant Gate</description>
+<enclosure url="https://archive.org/download/alex-probizintel-unit-economics-at-the-plant-gate-en/probizintel-podcast-s2e1-unit-economics-at-the-plant-gate-en.mp3" length="20866605" type="audio/mpeg"/>
+<itunes:image href="https://media.rss.com/mot-doi-chuyen-ong/2026_12_24_23_14_36_0da4b1d0-9a1d-44c9-90fa-24b4d39c4e5e.jpg"/>
+</item>
 <item>
 <title>Machine Building Career Guide — Podcast S2E1: One Foundation, Five Directions</title>
 <link>https://rss.com/podcasts/mot-doi-chuyen-ong/3465685</link><guid isPermaLink="true">https://rss.com/podcasts/mot-doi-chuyen-ong/3465685</guid>
