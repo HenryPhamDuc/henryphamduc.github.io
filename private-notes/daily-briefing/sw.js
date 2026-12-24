@@ -1,5 +1,5 @@
 /* Daily Audio Briefing service worker — offline app shell + last data */
-const CACHE = "daily-briefing-v2";
+const CACHE = "daily-briefing-v3";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

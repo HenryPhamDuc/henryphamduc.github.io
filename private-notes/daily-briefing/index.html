@@ -68,7 +68,7 @@ footer{color:var(--muted);font-size:.85rem;text-align:center;padding:20px}
   <h1 id="heroTitle">Your morning, spoken.</h1>
   <p id="heroSub">Weather, the news you follow, live stations and on-demand DeepCasts — read aloud in English or Vietnamese. Independent app: no account, works offline after first load.</p>
   <button class="playdial" id="playBriefing" aria-label="Play daily briefing">▶</button>
-  <div class="status" id="status"></div>
+  <div class="status" id="status"></div><div class="muted" style="text-align:center;font-size:.72rem">v3</div>
   <div class="row" style="justify-content:center" role="group" aria-label="Voice / Giọng đọc">
     <button class="chip" data-voice-preset="en-f">🇬🇧 EN · Female</button>
     <button class="chip" data-voice-preset="en-m">🇬🇧 EN · Male</button>
@@ -415,7 +415,7 @@ async function buildBriefing(){
   const chapters=[];
   const dateStr=new Date().toLocaleDateString(lang==="vi"?"vi-VN":"en-CA",{weekday:"long",year:"numeric",month:"long",day:"numeric"});
   // Weather is usually already on screen; never let a refresh block play.
-  await withDeadline(loadWeather(),4000,null);
+  if(!weatherText)await withDeadline(loadWeather(),3000,null);
   if(!weatherText)weatherText=store.get("weather","");
   chapters.push({title:t().weatherCh,text:`${t().greet()}. ${t().briefIntro(dateStr)} ${weatherText}`});
   // All topics + user feeds in parallel, hard 10s deadline total: play with
@@ -429,14 +429,14 @@ async function buildBriefing(){
       .then(xml=>{const items=parseRSS(xml);
         return items.length?{title:new URL(feed).hostname,text:itemsToText(items,5)}:null}).catch(()=>null))
   ];
-  const results=await withDeadline(Promise.all(jobs),10000,[]);
+  const results=await withDeadline(Promise.all(jobs),5000,[]);
   results.filter(Boolean).forEach(c=>chapters.push(c));
   if(chapters.length===1){
     // Every news route timed out: Hacker News (CORS-friendly), then cache.
     const saved=store.get("news",null);
     if(lang==="vi"&&saved&&saved.items&&saved.items.length)
       chapters.push({title:saved.label||topics[0],text:itemsToText(saved.items,5)});
-    else{const hn=await withDeadline(hnNews(),6000,[]);
+    else{const hn=await withDeadline(hnNews(),3000,[]);
       if(hn&&hn.length)chapters.push({title:topics[0],text:itemsToText(hn,5)});
       else if(saved&&saved.items&&saved.items.length)
         chapters.push({title:saved.label||topics[0],text:itemsToText(saved.items,5)});}
@@ -524,8 +524,8 @@ function applyLang(){
   t().topics.forEach((topic,i)=>{const b=document.createElement("button");b.className="chip";b.textContent=topic;b.onclick=()=>loadTopic(i);chips.appendChild(b)});
   renderStations();loadVoices();loadTopic(currentTopic);loadWeather().catch(()=>{$("weatherBox").textContent=store.get("weather","—")});
 }
-$("langEn").onclick=()=>{lang="en";store.set("lang",lang);applyLang()};
-$("langVi").onclick=()=>{lang="vi";store.set("lang",lang);applyLang()};
+$("langEn").onclick=()=>applyVoicePreset("en-"+(voicePreset.endsWith("-m")?"m":"f"));
+$("langVi").onclick=()=>applyVoicePreset("vi-"+(voicePreset.endsWith("-m")?"m":"f"));
 $("playBriefing").onclick=buildBriefing;
 $("refreshBtn").onclick=()=>{loadTopic(currentTopic);loadWeather().catch(()=>{})};
 $("geoBtn").onclick=()=>{
@@ -565,7 +565,7 @@ $("saveSettings").onclick=()=>{
 let deferredInstall=null;
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredInstall=e;$("installBtn").hidden=false});
 $("installBtn").onclick=async()=>{if(deferredInstall){deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;$("installBtn").hidden=true}};
-if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+if("serviceWorker" in navigator){let swReloaded=false;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(swReloaded)return;swReloaded=true;location.reload()});navigator.serviceWorker.register("sw.js?v=3",{updateViaCache:"none"}).then(r=>r.update()).catch(()=>{})}
 fillSettings();applyLang();applyVoicePreset(voicePreset);
 </script>
 </body>
