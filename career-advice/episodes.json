@@ -841,6 +841,20 @@
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3461875",
       "archive_status": "pending",
       "drive_url": "https://drive.google.com/file/d/1276eShhhX4gjCXxxmeZCcB9PI_xre6gx/view?usp=drivesdk"
+    },
+    {
+      "show": "process-control",
+      "type": "audiobook",
+      "book": 3,
+      "lang": "en",
+      "title": "Close the Loop: The Advanced Career Guide to Instrumentation and Control",
+      "duration": "68 min",
+      "rss_season": 6,
+      "rss_episode": 9,
+      "archive_url": "https://archive.org/details/alex-process-control-close-the-loop-advanced-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-close-the-loop-advanced-en/process-audiobook-3-close-the-loop-advanced-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/10cDWeZ5efZrIy_PtnZhUaZehFsAfsv59/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3462870"
     }
   ]
 }
