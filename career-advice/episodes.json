@@ -32,6 +32,22 @@
       "portal": "https://pro-instcontrol.github.io/",
       "rss_feed": "https://media.rss.com/mot-doi-chuyen-ong/feed.xml",
       "status": "live"
+    },
+    {
+      "slug": "young-people",
+      "name_en": "Young People — Big Dream — Great Ambition",
+      "name_vi": "Người Trẻ — Ước Mơ Lớn — Khát Vọng Lớn",
+      "portal": "https://henryphamduc.github.io/career-advice/young-people-big-dream-great-ambition.html",
+      "rss_feed": "https://media.rss.com/mot-doi-chuyen-ong/feed.xml",
+      "status": "live"
+    },
+    {
+      "slug": "senior-wisdom",
+      "name_en": "Senior — Wisdom — Balance",
+      "name_vi": "Người Cao Tuổi — Trí Tuệ — Cân Bằng",
+      "portal": "https://henryphamduc.github.io/career-advice/senior-wisdom-balance.html",
+      "rss_feed": "https://media.rss.com/mot-doi-chuyen-ong/feed.xml",
+      "status": "live"
     }
   ],
   "episodes": [
@@ -768,6 +784,63 @@
       "archive_mp3": "https://archive.org/download/alex-process-control-analytical-vi/process-podcast-s2e2-analytical-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1NGDlgoDNbQYAlecbpog8S_v3eAqOmVP6/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3462463"
+    },
+    {
+      "show": "young-people",
+      "type": "podcast",
+      "season": 1,
+      "episode": 1,
+      "lang": "en",
+      "title": "Win Friends by Listening",
+      "duration": "1 min 26 s",
+      "rss_season": 6,
+      "rss_episode": 1,
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3461865",
+      "archive_url": "https://archive.org/details/alex-young-people-podcast-s1e1-win-friends-en",
+      "archive_mp3": "https://archive.org/download/alex-young-people-podcast-s1e1-win-friends-en/yp-s1e1-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1c__rLuJN-DO2QpznCDNj2KlVEGpLpWxD/view?usp=drivesdk"
+    },
+    {
+      "show": "young-people",
+      "type": "podcast",
+      "season": 1,
+      "episode": 2,
+      "lang": "vi",
+      "title": "Đắc Nhân Tâm bằng lắng nghe",
+      "duration": "1 min 40 s",
+      "rss_season": 6,
+      "rss_episode": 2,
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3461867",
+      "archive_status": "pending",
+      "drive_url": "https://drive.google.com/file/d/1Ato7YHrjm7Nq_rqJiIMyTnZmpKkvm8UL/view?usp=drivesdk"
+    },
+    {
+      "show": "senior-wisdom",
+      "type": "podcast",
+      "season": 1,
+      "episode": 1,
+      "lang": "en",
+      "title": "An Old Story, a Quiet Mind",
+      "duration": "1 min 35 s",
+      "rss_season": 6,
+      "rss_episode": 3,
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3461871",
+      "archive_status": "pending",
+      "drive_url": "https://drive.google.com/file/d/1EoXuF293RQ-kQyoJ6q6AEZXMe3Y2g3kh/view?usp=drivesdk"
+    },
+    {
+      "show": "senior-wisdom",
+      "type": "podcast",
+      "season": 1,
+      "episode": 2,
+      "lang": "vi",
+      "title": "Chuyện Xưa, Tâm Tĩnh",
+      "duration": "1 min 48 s",
+      "rss_season": 6,
+      "rss_episode": 4,
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3461875",
+      "archive_status": "pending",
+      "drive_url": "https://drive.google.com/file/d/1276eShhhX4gjCXxxmeZCcB9PI_xre6gx/view?usp=drivesdk"
     }
   ]
 }
