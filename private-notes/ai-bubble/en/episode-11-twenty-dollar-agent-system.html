@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Episode 11 — A Twenty-Dollar Agent System That Never Sleeps — Private Notes</title><style>body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:#0c0d0f;color:#ece7df;line-height:1.75;margin:0}.wrap{max-width:860px;margin:auto;padding:32px 22px 70px}a{color:#e8c07d}h1{font-size:2rem;line-height:1.3}h2{margin-top:1.6em}.sub{color:#b8b0a2}.callout{border:1px solid #444;border-left:3px solid #e8c07d;border-radius:10px;padding:14px 18px;margin:20px 0}li{margin:.35em 0}</style></head><body><main class="wrap"><p><a href="index.html">← Private series</a> · <a href="../vi/bai-11-dung-20-do-cho-agent-chay-lien-tuc.html">Tiếng Việt</a></p>
+<h1>Episode 11 — Keeping Agents Working Non-Stop on Twenty Dollars a Month</h1>
+<p class="sub">Private note, 24 Dec 2026. Source: public post by Nguyen Dang Kien, 21 Dec 2026 (Vancouver time), 17 comments when read. Summary and analysis, not a copy. Not shared publicly.</p>
+<h2>The core idea</h2>
+<p>On the same roughly twenty-dollar monthly subscription, one person exhausts the quota in a morning while another keeps a whole agent system working all day and overnight. The difference is orchestration: what goes to a script, what goes to a cheap model, what truly needs a strong model, and what waits in a queue to use leftover quota before reset.</p>
+<h2>The author's four principles</h2>
+<ol>
+<li><b>Separate deterministic work from judgement work.</b> Rule-based tasks — normalizing identifiers, deduplication, open-access checks, lawful full-text download, bibliography export — should become a script written once and reused. Models should handle only reading comprehension and contextual judgement, such as whether a study meets the inclusion criteria of a systematic review. The saving is reuse across hundreds of later projects.</li>
+<li><b>Do not send a professor to do a first-year student's job.</b> Bulk first-pass classification of thousands of abstracts belongs to cheap specialized classification models called through scripts; only low-confidence or conflicting cases escalate to a strong model that lists evidence for and against each decision, before a human makes the final call.</li>
+<li><b>Use free compute.</b> Heavy work such as processing thousands of PDFs or transcribing audio can run on free cloud GPU capacity within its limits, with open-source OCR libraries instead of paid calls. The agent plans, writes code, runs it, reads results and fixes errors; a modest personal computer can still orchestrate.</li>
+<li><b>Queue valuable non-urgent work and spend leftover quota before reset.</b> Weekly literature updates, citation-network expansion, checking every citation in a draft, planned sensitivity analyses, re-reading a manuscript — all go into a prioritized waiting list. Near reset time the agent pulls work using remaining quota, saves progress and writes a morning report. The author warns against doing this on separately billed interfaces, where task size is hard to estimate and the wallet can burn.</li>
+</ol>
+<div class="callout"><p><b>The author's conclusion:</b> running agents is like managing staff. Value sits in orchestration, mobilizing outside resources and operating unattended — people have 24 hours and must sleep 7–8 of them; agents do not.</p></div>
+<h2>What needs verification</h2>
+<ul>
+<li>The post names specific classification models and prices, plus direct connection to a cloud environment. Those names and prices are not independently verified in this note; do not buy or commit spend based on them.</li>
+<li>Quotas, reset times and automation terms differ by plan and change over time; read current terms before scheduling quota-spending runs.</li>
+<li>Free compute has session and resource limits and its own terms; unsuitable for sensitive data until storage policy is clear.</li>
+<li>Cheap classification still errs; escalation and a human final decision remain essential, especially in research.</li>
+</ul>
+<h2>Applying it to Henry's system</h2>
+<ol>
+<li><b>Already aligned:</b> reusable scripts for download, normalization, packaging and dedupe; strong models for editing, translation and judgement; prioritized waiting queues; morning reports.</li>
+<li><b>Tighten further:</b> every queued job records deterministic versus judgement, estimated cost, quota source, hard stop and completion evidence — registry and claim-before-work discipline.</li>
+<li><b>Tier the models:</b> classification, labelling and first-pass screening on the cheapest reliable tier; only exceptions escalate. Measure escalation and error rates to prove the saving is real.</li>
+<li><b>Quota-spending schedule:</b> non-urgent queued work only, hard cap, automatic stop on quota or billing errors, never an automatic upgrade to pay-as-you-go.</li>
+<li><b>Measure output:</b> characters, verified completed items and hours saved per subscription; verified completions are the metric, not call counts.</li>
+</ol>
+<p class="sub">Source: <a href="https://www.facebook.com/100002091785063/posts/29643436148642720/">original post by Nguyen Dang Kien</a> · <a href="https://facebook.com/bsdangkien">author profile</a></p>
+</main></body></html>

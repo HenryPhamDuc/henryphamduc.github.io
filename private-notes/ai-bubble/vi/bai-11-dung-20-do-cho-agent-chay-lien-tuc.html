@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Bài 11 — Dùng 20 đô cho agent chạy liên tục — Ghi chú riêng</title><style>body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:#0c0d0f;color:#ece7df;line-height:1.75;margin:0}.wrap{max-width:860px;margin:auto;padding:32px 22px 70px}a{color:#e8c07d}h1{font-size:2rem;line-height:1.3}h2{margin-top:1.6em}.sub{color:#b8b0a2}.callout{border:1px solid #444;border-left:3px solid #e8c07d;border-radius:10px;padding:14px 18px;margin:20px 0}li{margin:.35em 0}</style></head><body><main class="wrap"><p><a href="index.html">← Chuỗi ghi chú riêng</a> · <a href="../en/episode-11-twenty-dollar-agent-system.html">English</a></p>
+<h1>Bài 11 — Cách cho agent làm việc không ngừng nghỉ chỉ với 20 đô/tháng</h1>
+<p class="sub">Ghi chú riêng, 24/12/2026. Nguồn: bài đăng công khai của Nguyen Dang Kien, 21/12/2026 (giờ Vancouver), 17 bình luận khi đọc. Đây là bản tóm tắt và phân tích, không sao chép nguyên văn. Không chia sẻ công khai.</p>
+<h2>Ý chính</h2>
+<p>Cùng một gói thuê bao khoảng 20 đô/tháng, có người hết hạn mức trong một buổi sáng, có người duy trì được cả một hệ agent làm việc cả ngày và trong lúc ngủ. Khác biệt không nằm ở model, mà ở cách điều phối: việc nào giao cho script, việc nào giao cho model rẻ, việc nào mới cần model mạnh, và việc nào xếp hàng chờ để dùng nốt hạn mức trước giờ reset.</p>
+<h2>Bốn nguyên tắc của tác giả</h2>
+<ol>
+<li><b>Tách việc xác định và việc cần phán đoán.</b> Việc có quy tắc rõ ràng — chuẩn hóa mã định danh, loại trùng, kiểm tra truy cập mở, tải toàn văn hợp lệ, xuất định dạng thư mục — nên viết script một lần rồi dùng lại nhiều lần. Model chỉ nên xử lý phần cần đọc hiểu và phán đoán theo ngữ cảnh, ví dụ đánh giá một nghiên cứu có đáp ứng tiêu chí chọn mẫu của tổng quan hệ thống hay không. Tiết kiệm nằm ở chỗ script dùng lại được cho hàng trăm đề tài sau.</li>
+<li><b>Đừng gọi giáo sư làm việc của sinh viên năm nhất.</b> Phân loại sơ bộ hàng nghìn tóm tắt nên giao cho model chuyên phân loại giá rẻ, qua script gọi giao diện lập trình; chỉ trường hợp độ tin cậy thấp hoặc mâu thuẫn mới chuyển lên model mạnh để đọc và liệt kê bằng chứng cho từng quyết định, trước khi con người chốt.</li>
+<li><b>Tận dụng tính toán miễn phí.</b> Tác vụ nặng như xử lý hàng nghìn tệp PDF hay chuyển âm thanh thành văn bản có thể đưa lên môi trường đám mây miễn phí có GPU trong hạn mức, dùng thư viện mã nguồn mở cho nhận dạng ký tự thay vì gọi dịch vụ trả phí. Agent lên kế hoạch, viết mã, chạy, đọc kết quả và tự sửa lỗi; máy cá nhân yếu vẫn điều phối được.</li>
+<li><b>Xếp hàng việc chờ và vét hạn mức trước reset.</b> Việc có giá trị nhưng không khẩn — cập nhật bài mới trong tuần, mở rộng mạng lưới trích dẫn, kiểm tra từng trích dẫn trong bản thảo, chạy phân tích nhạy đã lên kế hoạch, đọc lại bản thảo — đưa vào danh sách chờ theo ưu tiên. Gần giờ reset, agent lấy việc ra làm bằng hạn mức còn dư, lưu tiến độ và xuất báo cáo cho buổi sáng. Tác giả cảnh báo không áp dụng cách này cho giao diện tính phí riêng vì khó ước lượng độ lớn của việc, dễ cháy ví.</li>
+</ol>
+<div class="callout"><p><b>Kết luận của tác giả:</b> điều phối agent giống điều phối nhân viên. Giá trị nằm ở khả năng điều phối, huy động nguồn lực bên ngoài và tự vận hành khi chủ không có mặt — vì con người chỉ có 24 giờ và phải ngủ 7–8 giờ, còn agent thì không.</p></div>
+<h2>Phần cần kiểm chứng</h2>
+<ul>
+<li>Bài viết nêu một số tên model và mức giá cụ thể cho model phân loại, cùng khả năng kết nối trực tiếp tới môi trường đám mây. Các tên và giá này chưa được kiểm chứng độc lập trong ghi chú này; không nên dựa vào đó để mua hay cam kết chi phí.</li>
+<li>Hạn mức, giờ reset và điều khoản dùng tự động khác nhau theo gói và thay đổi theo thời gian; cần đọc điều khoản hiện hành của từng dịch vụ trước khi xếp lịch vét hạn mức.</li>
+<li>Tính toán miễn phí có giới hạn phiên, giới hạn tài nguyên và điều khoản sử dụng; không phù hợp cho dữ liệu nhạy cảm nếu chưa rõ chính sách lưu trữ.</li>
+<li>Phân loại rẻ vẫn sai; vòng chuyển lên model mạnh và chốt cuối của con người là phần không bỏ được, nhất là trong nghiên cứu.</li>
+</ul>
+<h2>Áp dụng cho hệ của Henry</h2>
+<ol>
+<li><b>Đã đúng hướng:</b> script dùng lại cho tải, chuẩn hóa, đóng gói, kiểm tra trùng; model mạnh cho biên tập, dịch và phán đoán; hàng đợi việc chờ theo ưu tiên; báo cáo sáng.</li>
+<li><b>Nên siết thêm:</b> mỗi việc vào hàng đợi ghi rõ loại xác định hay cần phán đoán, chi phí ước lượng, hạn mức nguồn, điểm dừng cứng và bằng chứng hoàn thành — đúng tinh thần sổ đăng ký và kiểm tra trước khi giao.</li>
+<li><b>Chia tầng model:</b> việc phân loại, gắn nhãn, sàng lọc sơ bộ dùng tầng rẻ nhất đủ tin cậy; chỉ ngoại lệ mới lên tầng mạnh. Đo tỉ lệ chuyển tầng và tỉ lệ sai để biết có thật sự tiết kiệm hay không.</li>
+<li><b>Lịch vét hạn mức:</b> chỉ dùng cho việc chờ không khẩn, có trần cứng, tự dừng khi gặp lỗi hạn mức hoặc thanh toán, và không bao giờ tự nâng cấp gói trả theo dùng.</li>
+<li><b>Đo hiệu quả:</b> ghi số ký tự, số việc hoàn thành đã kiểm chứng và số giờ tiết kiệm cho mỗi gói thuê bao; con số hoàn thành đã kiểm chứng mới là thước đo, không phải số lần gọi.</li>
+</ol>
+<p class="sub">Nguồn: <a href="https://www.facebook.com/100002091785063/posts/29643436148642720/">bài đăng gốc của Nguyen Dang Kien</a> · <a href="https://facebook.com/bsdangkien">trang cá nhân tác giả</a></p>
+</main></body></html>
