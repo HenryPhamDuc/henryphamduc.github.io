@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Bài 12 — LeCun: Học thuộc cả Internet chưa chắc thông minh bằng một con mèo — Ghi chép riêng</title><style>body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:#0c0d0f;color:#ece7df;line-height:1.75;margin:0}.wrap{max-width:860px;margin:auto;padding:32px 22px 70px}a{color:#e8c07d}h1{font-size:2rem;line-height:1.3}h2{margin-top:1.6em}.sub{color:#b8b0a2}.callout{border:1px solid #444;border-left:3px solid #e8c07d;border-radius:10px;padding:14px 18px;margin:20px 0}li{margin:.35em 0}</style></head><body><main class="wrap"><p><a href="index.html">← Chuỗi ghi chép riêng</a> · <a href="../en/episode-12-lecun-world-models.html">English</a></p>
+<h1>Bài 12 — LeCun: Học thuộc cả Internet vẫn chưa chắc thông minh bằng một con mèo</h1>
+<p class="sub">Ghi chép riêng, 24/12/2026. Tổng hợp từ bài viết Henry chia sẻ, thuật lại chia sẻ của Yann LeCun trên kênh Futurology (qua Hỏi Dân IT). Tóm tắt và phân tích, không chép nguyên văn. Không chia sẻ công khai.</p>
+<h2>Luận điểm cốt lõi</h2>
+<p>Các công ty công nghệ đang đổ hàng trăm tỷ đô la huấn luyện những mô hình ngày càng lớn trên hàng nghìn tỷ token. Yann LeCun — giải Turing 2018, cựu lãnh đạo nghiên cứu AI tại Meta, nay sáng lập AMI Labs — cho rằng chúng ta có thể đang nhầm lẫn giữa trí nhớ và trí thông minh. Ông đặt cược vào <b>mô hình thế giới</b> (world models), thay vì chỉ tiếp tục mở rộng các mô hình ngôn ngữ lớn.</p>
+<h2>Sáu ý chính</h2>
+<ol>
+<li><b>Một thiếu niên học lái xe trong khoảng 20 giờ.</b> Con người đã có sẵn hiểu biết về cách thế giới vận hành nên học kỹ năng mới chỉ cần rất ít dữ liệu. Trí thông minh thực sự, theo cách nhìn này, là thích nghi với tình huống chưa từng gặp và biết phải làm gì khi không có sẵn câu trả lời. Biết rất nhiều không đồng nghĩa hiểu thế giới vận hành ra sao.</li>
+<li><b>Dự đoán token tiếp theo có thể không dẫn tới AGI.</b> Cách này cực kỳ hiệu quả với ngôn ngữ, nhưng thế giới vật lý đầy chi tiết không đoán trước được: quay từ gốc cây lên tán lá, ta đoán được cành và lá, nhưng không đoán được từng chiếc lá rung hướng nào hay một con chim bất ngờ bay qua. Bộ não chỉ giữ lại điều quan trọng để ra quyết định.</li>
+<li><b>Một con mèo đang làm điều nhiều hệ thống AI còn chật vật.</b> Nhảy lên nóc tủ, mèo ước lượng khoảng cách, lực nhảy, trọng lực và độ bám từ kinh nghiệm — không cần phương trình. Trẻ nhỏ cũng học rằng vật không được nâng đỡ sẽ rơi, trước cả khi biết đọc. Mô hình thế giới chính là bộ mô phỏng bên trong đó: hiểu môi trường, dự đoán hậu quả hành động, lập kế hoạch tới mục tiêu. Kiến trúc LeCun đề xuất, <b>JEPA</b> (Joint Embedding Predictive Architecture), học biểu diễn trừu tượng và bỏ chi tiết ngẫu nhiên thay vì dự đoán từng điểm ảnh.</li>
+<li><b>Biết hậu quả trước khi hành động.</b> Suy luận thực sự là tìm kiếm và mô phỏng: quan sát trạng thái, mô phỏng các hành động khả thi, dự đoán hậu quả, loại bỏ phương án vi phạm ràng buộc an toàn, chọn phương án tốt nhất. An toàn được thiết kế ngay trong khâu lập kế hoạch, không vá sau khi đã có kết quả.</li>
+<li><b>Tương lai không nên nằm trong tay một vài công ty Mỹ.</b> Mô hình nền tảng đang thành hạ tầng thiết yếu, như nền tảng mở đã dựng nên Internet (Linux, Apache, MySQL, PHP). Nếu hàng tỷ người học tập và quyết định qua một vài trợ lý độc quyền, ngôn ngữ và hệ giá trị của một nền văn hóa sẽ chi phối. Ý tưởng <b>Project Tapestry</b> của LeCun: các quốc gia, trường đại học và doanh nghiệp cùng xây mô hình nền tảng chung, đóng góp năng lực tính toán mà không phải chia sẻ dữ liệu gốc — giữ chủ quyền dữ liệu.</li>
+<li><b>Siêu trí tuệ không nhất thiết là đối thủ.</b> Máy đã vượt con người về tính toán, cờ vua, cờ vây. Nhà khoa học có cộng sự thông minh hơn sẽ giải được bài toán khó hơn; AI cũng có thể khuếch đại trí tuệ con người như vậy.</li>
+</ol>
+<div class="callout"><p><b>Câu hỏi để ngỏ:</b> chúng ta chi hàng trăm tỷ đô la xây những cỗ máy ngày càng biết nhiều hơn. Chúng đang thực sự thông minh hơn — hay chỉ là những bộ nhớ khổng lồ giao tiếp cực kỳ thuyết phục? Bước đột phá tiếp theo có thể nằm ở hiểu thế giới và học từ trải nghiệm, không phải đọc thêm nghìn tỷ token.</p></div>
+<h2>Lưu ý</h2>
+<ul>
+<li>Mô hình thế giới vẫn là hướng nghiên cứu đang phát triển, chưa phải lời giải hoàn chỉnh cho AGI; quan điểm của LeCun về giới hạn của mô hình ngôn ngữ lớn đang được nhiều nhà nghiên cứu tranh luận.</li>
+<li>Chi tiết trong bài (AMI Labs, Project Tapestry, cuộc trò chuyện Futurology) theo bài viết được chia sẻ, chưa kiểm chứng độc lập cho ghi chép này.</li>
+</ul>
+<h2>Áp dụng vào hệ thống của Henry</h2>
+<ol>
+<li><b>Trí nhớ và phán đoán:</b> thư viện của ta là trí nhớ; lớp giá trị nằm ở kiểm chứng, hình ảnh khớp nội dung, cổng QA — đúng lớp “chỉ giữ điều quan trọng để quyết định”.</li>
+<li><b>Hậu quả trước khi hành động:</b> pilot trước, claim trước khi làm, lint/Whisper/verifier là an toàn ở khâu lập kế hoạch, không phải vá sau. Giữ nguyên.</li>
+<li><b>Hạ tầng mở:</b> tài sản mang theo được (site riêng, feed, bản gốc Drive/archive, định dạng mở) thay vì phụ thuộc một trợ lý độc quyền — luận điểm Tapestry ở quy mô cá nhân.</li>
+</ol>
+</main></body></html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Episode 12 — LeCun: Memorizing the Internet Is Not Intelligence — Private Notes</title><style>body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:#0c0d0f;color:#ece7df;line-height:1.75;margin:0}.wrap{max-width:860px;margin:auto;padding:32px 22px 70px}a{color:#e8c07d}h1{font-size:2rem;line-height:1.3}h2{margin-top:1.6em}.sub{color:#b8b0a2}.callout{border:1px solid #444;border-left:3px solid #e8c07d;border-radius:10px;padding:14px 18px;margin:20px 0}li{margin:.35em 0}</style></head><body><main class="wrap"><p><a href="index.html">← Private series</a> · <a href="../vi/bai-12-lecun-mo-hinh-the-gioi.html">Tiếng Việt</a></p>
+<h1>Episode 12 — LeCun: Memorizing the Whole Internet Still May Not Beat a Cat</h1>
+<p class="sub">Private note, 24 Dec 2026. Synthesized from a Vietnamese post shared by Henry, reporting Yann LeCun's remarks in a Futurology conversation (via Hỏi Dân IT). Summary and analysis, not a copy. Not shared publicly.</p>
+<h2>The core claim</h2>
+<p>Technology companies are spending hundreds of billions of dollars training ever-larger models on trillions of tokens. Yann LeCun — Turing Award winner (2018), former head of AI research at Meta, now founder of AMI Labs — argues we may be confusing memory with intelligence. His bet is on <b>world models</b>, not only on scaling large language models.</p>
+<h2>Six points</h2>
+<ol>
+<li><b>A teenager learns to drive in about 20 hours.</b> Humans arrive with a working sense of how the world behaves, so a new skill needs little data. Real intelligence, in this view, is adapting to unseen situations and knowing what to do without a ready answer. Knowing a great deal is not the same as understanding how the world works.</li>
+<li><b>Next-token prediction may not reach AGI.</b> It works superbly for language, but the physical world is full of unpredictable detail: filming up through a tree canopy, you can expect branches and leaves, not the exact motion of every leaf or a bird crossing the frame. The brain keeps only what matters for decisions.</li>
+<li><b>A cat already does what AI struggles with.</b> Jumping onto a cabinet, a cat estimates distance, force, gravity and grip from experience — no equations. Children likewise learn that unsupported objects fall before they can read. A world model is that inner simulator: understand the environment, predict the consequences of actions, plan toward a goal. LeCun's proposed architecture, <b>JEPA</b> (Joint Embedding Predictive Architecture), learns abstract representations and discards random detail instead of predicting every pixel.</li>
+<li><b>Know the consequences before acting.</b> Real reasoning is search and simulation: observe the state, simulate candidate actions, predict outcomes, reject options that break safety constraints, choose the best. Safety is designed into planning, not patched after output.</li>
+<li><b>The future should not belong to a few American companies.</b> Foundation models are becoming essential infrastructure, like the open stack that built the internet (Linux, Apache, MySQL, PHP). If billions learn and decide through a few proprietary assistants, one culture's language and values dominate. LeCun's <b>Project Tapestry</b> idea: countries, universities and companies jointly build a shared foundation model, contributing compute without surrendering raw data — data sovereignty preserved.</li>
+<li><b>Superintelligence need not be an adversary.</b> Machines already surpass us at calculation, chess and Go. A scientist with smarter collaborators solves harder problems; AI can amplify human intellect the same way.</li>
+</ol>
+<div class="callout"><p><b>The question left open:</b> we are spending hundreds of billions to build machines that know more and more. Are they becoming more intelligent — or just enormous memories that converse very persuasively? The next breakthrough may be understanding the world and learning from experience, not reading more trillions of tokens.</p></div>
+<h2>Caveats</h2>
+<ul>
+<li>World models are a research direction, not a finished answer to AGI; LeCun's critique of LLM scaling is actively debated by other researchers.</li>
+<li>Details here (AMI Labs, Project Tapestry, the Futurology conversation) are as reported in the shared post and were not independently verified for this note.</li>
+</ul>
+<h2>Applying it to Henry's system</h2>
+<ol>
+<li><b>Memory vs judgement:</b> our libraries are the memory; the value layer is verification, matching visuals, QA gates — exactly the "keep only what matters for decisions" layer.</li>
+<li><b>Consequences before acting:</b> pilot-first, claim-before-work, lint/Whisper/verifier gates are planning-time safety, not after-the-fact patching. Keep them.</li>
+<li><b>Open infrastructure:</b> portable assets (own sites, feeds, Drive/archive masters, open formats) over dependence on any single proprietary assistant — the Tapestry argument at personal scale.</li>
+</ol>
+</main></body></html>
