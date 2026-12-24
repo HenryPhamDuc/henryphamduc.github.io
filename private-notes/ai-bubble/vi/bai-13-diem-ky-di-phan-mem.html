@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Bài 13 — Điểm kỳ dị phần mềm: xây nhanh hơn cả lên kế hoạch — Ghi chép riêng</title><style>body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:#0c0d0f;color:#ece7df;line-height:1.75;margin:0}.wrap{max-width:860px;margin:auto;padding:32px 22px 70px}a{color:#e8c07d}h1{font-size:2rem;line-height:1.3}h2{margin-top:1.6em}.sub{color:#b8b0a2}.callout{border:1px solid #444;border-left:3px solid #e8c07d;border-radius:10px;padding:14px 18px;margin:20px 0}li{margin:.35em 0}</style></head><body><main class="wrap"><p><a href="index.html">← Chuỗi ghi chép riêng</a> · <a href="../en/episode-13-software-singularity.html">English</a></p>
+<h1>Bài 13 — Điểm kỳ dị phần mềm: xây nhanh hơn cả lên kế hoạch</h1>
+<p class="sub">Ghi chép riêng, 24/12/2026. Tổng hợp từ bài Hỏi Dân IT Official ngày 24/12/2026, thuật lại bài viết ngày 21/12 của Boris Cherny, người tạo Claude Code. Tóm tắt và phân tích bằng lời riêng, không chép nguyên văn. Nguồn gốc: <a href="https://www.facebook.com/100063610207250/posts/1828858139244509/">bài đăng Facebook</a>. Không chia sẻ công khai.</p>
+<h2>Luận điểm cốt lõi</h2>
+<p>Cherny gọi giai đoạn hiện nay là <b>“Software Singularity” — điểm kỳ dị phần mềm</b>: thời điểm việc biến ý tưởng thành phần mềm chạy được trở nên nhanh hơn tốc độ con người suy nghĩ và quyết định nên xây gì tiếp theo. Điều này không đòi hỏi máy phải thông minh hơn người; chỉ cần máy thực thi nhanh hơn nhịp ra quyết định của chúng ta.</p>
+<h2>Ý chính</h2>
+<ol>
+<li><b>Ba thời kỳ lập trình.</b> Machine code và Assembly (1948–1957); ngôn ngữ bậc cao (1957–2024), khi ta giao phần khó cho compiler; và lập trình bằng prompt cho mô hình AI (2024 đến nay), tiến tới agent quản lý agent. Mỗi bước hạ chi phí biến mong muốn của người thành hành động của máy, và nhu cầu phần mềm tăng theo — phần lớn vấn đề giải được bằng phần mềm trước đây chưa được giải chỉ vì quá đắt.</li>
+<li><b>Con số tại Anthropic, theo Cherny.</b> Khi Claude Code ra mắt tháng 2/2025, Claude viết chỉ vài phần trăm lượng code được merge; khoảng 15 tháng sau vượt 80%; nay tiến sát 100%, và bản thân ông hơn một năm không tự tay viết dòng code nào. Thời lượng tác vụ AI tự hoàn thành tăng từ khoảng 50 phút lên 30–40 giờ. Một kỹ sư sản phẩm được ước tính có sản lượng tương đương 10–100 kỹ sư vài năm trước; đội 1–2 người đang xây trình duyệt, hệ điều hành, ngôn ngữ lập trình. Claude Code và công cụ đưa code lên production đều do Claude viết.</li>
+<li><b>Lộ trình dài hạn bị bỏ.</b> Roadmap sáu tháng đầu mất 4–6 tháng, roadmap sau 2–3 tháng, rồi một tháng — sau đó đội bỏ hẳn roadmap dài hạn. Phần việc còn lại của con người dịch chuyển sang diễn đạt rõ cần xây gì: vấn đề sản phẩm, thiết kế hệ thống cấp cao, cách kiểm chứng giả định. Giới hạn không còn là khả năng viết code mà là khả năng tưởng tượng thứ cần xây tiếp theo.</li>
+<li><b>Nhanh hơn không có nghĩa không lỗi.</b> Tháng 3, một lỗi do chính Cherny đưa lên production khiến Claude mất trí nhớ hai tuần, vượt qua mọi kiểm tra của người và hệ tự động; chỉ phiên bản mô hình sau, phát hành 10 tuần sau đó, mới tìm ra. Bài học của ông: mỗi lỗi thành một test case để tự động hóa ngăn lặp lại. Ngoại lệ vẫn còn: hạ tầng lớn, phối hợp nhiều đội và bộ phận phi kỹ thuật vẫn mất nhiều tháng.</li>
+</ol>
+<div class="callout"><p><b>Điểm nghẽn dịch chuyển:</b> ngày trước mất 10 phút nghĩ tính năng và 10 ngày viết code; tương lai có thể đảo ngược — 10 ngày nghĩ nên xây gì, 10 phút để AI triển khai. Ai cũng tạo được phần mềm thì thứ phân biệt kỹ sư giỏi là hiểu vấn đề, kiến trúc, đặc tả, kiểm chứng và quyết định. Không biết mình giải quyết vấn đề gì thì chỉ tạo nợ kỹ thuật nhanh hơn.</p></div>
+<h2>Lưu ý bằng chứng</h2>
+<ul>
+<li>Các con số năng suất và tỷ lệ code do AI viết là chia sẻ nội bộ và ước tính của Cherny, chưa được kiểm chứng độc lập; “điểm kỳ dị phần mềm” là cách ông mô tả thay đổi đang quan sát, không phải định luật đã chứng minh.</li>
+<li>Anthropic là môi trường đặc biệt: đội xây chính công cụ, mô hình mạnh nhất, văn hóa thử nghiệm. Không suy thẳng sang mọi tổ chức hay mọi loại phần mềm.</li>
+</ul>
+<h2>Áp dụng cho hệ thống của Henry</h2>
+<ol>
+<li><b>Đặc tả và kiểm chứng là nút thắt mới:</b> đúng vị trí Henry đang đứng — chọn xây gì, pilot QA, lint/Whisper/verifier, manifest. Khi thực thi rẻ đi, cổng kiểm chứng càng là giá trị, không phải thủ tục.</li>
+<li><b>Mỗi lỗi thành test case:</b> đã là luật nhà mình — HOST ONE/TWO thành lint, Allow-card thành quy tắc không relaunch mù, CORS karaoke thành luật cấm. Ghi vào AGENTS.md mỗi lần là tự động hóa ngăn lặp lại.</li>
+<li><b>Bỏ roadmap cứng, giữ hàng đợi ưu tiên:</b> Bài 11 đã đi hướng này — việc giá trị chờ trong QUEUE.md, quota dư quét vào việc đã xếp hạng, báo cáo buổi sáng. Kế hoạch dài hạn nhường chỗ cho hàng đợi + cổng QA.</li>
+<li><b>Cẩn thận với con số 10–100 lần:</b> sản lượng đo bằng hoàn thành đã kiểm chứng (verified completions), không phải dòng code hay số tập sinh ra. Nhanh mà sai là nợ, như 562 podcast lỗi nhãn đã dạy.</li>
+</ol>
+</main></body></html>

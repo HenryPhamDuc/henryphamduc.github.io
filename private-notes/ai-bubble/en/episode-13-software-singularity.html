@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Episode 13 — The Software Singularity: Building Faster Than Planning — Private Notes</title><style>body{font-family:'Be Vietnam Pro',system-ui,sans-serif;background:#0c0d0f;color:#ece7df;line-height:1.75;margin:0}.wrap{max-width:860px;margin:auto;padding:32px 22px 70px}a{color:#e8c07d}h1{font-size:2rem;line-height:1.3}h2{margin-top:1.6em}.sub{color:#b8b0a2}.callout{border:1px solid #444;border-left:3px solid #e8c07d;border-radius:10px;padding:14px 18px;margin:20px 0}li{margin:.35em 0}</style></head><body><main class="wrap"><p><a href="index.html">← Private notes series</a> · <a href="../vi/bai-13-diem-ky-di-phan-mem.html">Tiếng Việt</a></p>
+<h1>Episode 13 — The Software Singularity: Building Faster Than Planning</h1>
+<p class="sub">Private note, Dec 24, 2026. Synthesised from the Hỏi Dân IT Official post of Dec 24, 2026, reporting Boris Cherny's Dec 21 blog post; Cherny created Claude Code. Summarised and analysed in our own words, not copied. Original: <a href="https://www.facebook.com/100063610207250/posts/1828858139244509/">Facebook post</a>. Not for public sharing.</p>
+<h2>Core claim</h2>
+<p>Cherny calls the present moment the <b>“Software Singularity”</b>: the point where turning an idea into working software becomes faster than humans thinking and deciding what to build next. It does not require machines to be smarter than people — only faster at execution than our decision cycle.</p>
+<h2>Main points</h2>
+<ol>
+<li><b>Three eras of programming.</b> Machine code and assembly (1948–1957); high-level languages (1957–2024), when we handed the hard part to compilers; and prompting AI models (2024–present), moving toward agents managing agents. Each step cut the cost of turning human intent into machine action, and software demand grew with it — most software-solvable problems stayed unsolved only because building was too expensive.</li>
+<li><b>The Anthropic numbers, per Cherny.</b> At Claude Code's February 2025 launch, Claude wrote a few percent of merged code; about 15 months later over 80%; now near 100%, and he himself has not hand-written a line in over a year. Autonomous task duration grew from about 50 minutes to 30–40 hours. One product engineer is estimated at the output of 10–100 engineers of a few years ago; teams of one or two are building browsers, operating systems and programming languages. Claude Code and its production tooling are written by Claude.</li>
+<li><b>Long roadmaps abandoned.</b> The first six-month roadmap took 4–6 months, the next 2–3, then one — after which the team dropped long-term roadmaps. Human work shifts to stating clearly what to build: the product problem, high-level system design, and how assumptions get verified. The limit is no longer coding ability but imagining what to build next.</li>
+<li><b>Faster does not mean faultless.</b> In March, a bug Cherny himself shipped made Claude lose its memory for two weeks, passing every human and automated check; only the next model version, released 10 weeks later, found it. His lesson: every failure becomes a test case that automates prevention. Exceptions remain: large infrastructure and cross-team, non-technical coordination still take months.</li>
+</ol>
+<div class="callout"><p><b>The bottleneck moves:</b> once it took 10 minutes to think of a feature and 10 days to code it; the future may invert that — 10 days deciding what to build, 10 minutes for AI to implement. When anyone can produce software, what distinguishes a good engineer is problem understanding, architecture, specification, verification and judgement. Without knowing which problem you are solving, you only create technical debt faster.</p></div>
+<h2>Caveats</h2>
+<ul>
+<li>The productivity and AI-code-share figures are Cherny's internal reports and estimates, not independently verified research; “software singularity” is his description of an observed shift, not a proven law.</li>
+<li>Anthropic is a special environment: the team builds the tool itself, with the strongest models and an experimentation culture. Do not extrapolate directly to every organisation or kind of software.</li>
+</ul>
+<h2>Applying it to Henry's system</h2>
+<ol>
+<li><b>Specification and verification are the new bottleneck:</b> exactly where Henry sits — choosing what to build, pilot QA, lint/Whisper/verifier gates, manifests. As execution gets cheap, the verification gate is the value, not overhead.</li>
+<li><b>Every failure becomes a test case:</b> already house law — HOST ONE/TWO became a lint, Allow cards became a no-blind-relaunch rule, karaoke CORS became a standing ban. Writing each into AGENTS.md is the automation that prevents repeats.</li>
+<li><b>Drop rigid roadmaps, keep a priority queue:</b> Episode 11 already pointed this way — valuable work waits in QUEUE.md, surplus quota sweeps ranked items, morning report. Long plans give way to queue plus QA gates.</li>
+<li><b>Beware the 10–100× figure:</b> output is measured in verified completions, not lines of code or episodes generated. Fast and wrong is debt, as 562 mislabelled podcasts taught us.</li>
+</ol>
+</main></body></html>
