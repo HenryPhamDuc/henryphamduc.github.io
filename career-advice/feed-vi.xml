@@ -6,8 +6,16 @@
 <atom:link href="https://henryphamduc.github.io/career-advice/feed-vi.xml" rel="self" type="application/rss+xml"/>
 <description>Podcast và sách nói hướng nghiệp từ bốn cổng kỹ thuật: Địa kỹ thuật, Chế tạo máy, ProBizIntel và Điều khiển quá trình.</description>
 <language>vi</language>
-<itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261224_151429_7a0808cc310377a08f1c2cc31d719f86.jpg"/>
+<itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261224_191421_fd1d5a11f07c19d4b426bf4deca40367.jpg"/>
 <itunes:explicit>false</itunes:explicit>
+<item>
+<title>Cẩm Nang Nghề Chế Tạo Máy — Podcast S2E2: Một nền tảng, năm hướng</title>
+<link>https://rss.com/podcasts/mot-doi-chuyen-ong/3465689</link><guid isPermaLink="true">https://rss.com/podcasts/mot-doi-chuyen-ong/3465689</guid>
+<pubDate>Thu, 24 Dec 2026 19:14:21 GMT</pubDate>
+<description>Cẩm Nang Nghề Chế Tạo Máy — Podcast S2E2: Một nền tảng, năm hướng</description>
+<enclosure url="https://archive.org/download/alex-machine-podcast-s2e2-nam-mo-dun-vi/machine-podcast-s2e2-nam-mo-dun-vi.mp3" length="8784045" type="audio/mpeg"/>
+<itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261224_191421_fd1d5a11f07c19d4b426bf4deca40367.jpg"/>
+</item>
 <item>
 <title>Phán đoán hiện trường địa kỹ thuật — Podcast S2E2: Cảm biến tải và đường truyền tải trung thực</title>
 <link>https://rss.com/podcasts/mot-doi-chuyen-ong/3465299</link><guid isPermaLink="true">https://rss.com/podcasts/mot-doi-chuyen-ong/3465299</guid>

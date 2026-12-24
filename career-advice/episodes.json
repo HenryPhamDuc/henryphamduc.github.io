@@ -885,6 +885,36 @@
       "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e2-vi/geotechnical-podcast-s2e2-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1-AcyDnAnJjp0xVcek1wSWFZxkrNC8RCS/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3465299"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 2,
+      "episode": 1,
+      "lang": "en",
+      "title": "One Foundation, Five Directions",
+      "duration": "4 min",
+      "rss_season": 7,
+      "rss_episode": 2,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s2e1-five-modules-en",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e1-five-modules-en/machine-podcast-s2e1-five-modules-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/14Ww6njhUkCfoU-gfxgFo8GqGBJaWYELA/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3465685"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 2,
+      "episode": 2,
+      "lang": "vi",
+      "title": "Một nền tảng, năm hướng",
+      "duration": "4 min",
+      "rss_season": 7,
+      "rss_episode": 3,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s2e2-nam-mo-dun-vi",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e2-nam-mo-dun-vi/machine-podcast-s2e2-nam-mo-dun-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1z1_GUx9lYcUh_EMyu4dIpJWEr6PmtgOP/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3465689"
     }
   ]
 }
