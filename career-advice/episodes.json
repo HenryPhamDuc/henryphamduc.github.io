@@ -945,6 +945,20 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-unit-economics-at-the-plant-gate-vi/probizintel-podcast-s2e2-unit-economics-at-the-plant-gate-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1WwdoYRI6DbmWkDOQG2wekQjWafefEsLp/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3466213"
+    },
+    {
+      "show": "process-control",
+      "type": "audiobook",
+      "book": 4,
+      "lang": "vi",
+      "title": "Đóng Vòng Lặp Điều Khiển: Cẩm nang nghề nghiệp cao cấp về Đo Lường và Điều Khiển",
+      "duration": "66 min",
+      "rss_season": 7,
+      "rss_episode": 6,
+      "archive_url": "https://archive.org/details/alex-process-control-close-the-loop-advanced-vi",
+      "archive_mp3": "https://archive.org/download/alex-process-control-close-the-loop-advanced-vi/process-audiobook-4-dong-vong-lap-dieu-khien-advanced-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1ROeePe6Mza0tucirD5raEj2Jriy4IY7U/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3466494"
     }
   ]
 }
