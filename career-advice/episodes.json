@@ -989,6 +989,36 @@
       "archive_mp3": "https://archive.org/download/alex-process-control-final-elements-vi/process-podcast-s2e4-final-elements-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1ZNuaUFke0UjBdgerSJplpjgUDF0dPFqU/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3467306"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 2,
+      "episode": 3,
+      "lang": "en",
+      "title": "Thresholds That Trigger Action, Not Meetings",
+      "duration": "4 min",
+      "rss_season": 7,
+      "rss_episode": 9,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s2e3-en",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e3-en/geotechnical-podcast-s2e3-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1IrEUJ2555QijSqwx0-c7jh-K1INLDbFi/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3467575"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 2,
+      "episode": 4,
+      "lang": "vi",
+      "title": "Ngưỡng kích hoạt hành động, không phải cuộc họp",
+      "duration": "4 min",
+      "rss_season": 7,
+      "rss_episode": 10,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s2e4-vi",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e4-vi/geotechnical-podcast-s2e4-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1I_WwntVaTrnDMidCZ7o7d-6uxuRnZDEW/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3467583"
     }
   ]
 }
