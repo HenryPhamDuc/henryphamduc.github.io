@@ -1019,6 +1019,36 @@
       "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e4-vi/geotechnical-podcast-s2e4-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1I_WwntVaTrnDMidCZ7o7d-6uxuRnZDEW/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3467583"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 2,
+      "episode": 3,
+      "lang": "en",
+      "title": "Apprenticeship, University, or Both",
+      "duration": "4 min",
+      "rss_season": 8,
+      "rss_episode": 1,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s2e3-apprenticeship-en",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e3-apprenticeship-en/machine-podcast-s2e3-apprenticeship-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1m4m8BiwP2vvW7o0oGLux14JmTabCK8VC/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3467908"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 2,
+      "episode": 4,
+      "lang": "vi",
+      "title": "Học nghề, đại học, hay cả hai",
+      "duration": "3 min",
+      "rss_season": 8,
+      "rss_episode": 2,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s2e4-hoc-nghe-dai-hoc-vi",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e4-hoc-nghe-dai-hoc-vi/machine-podcast-s2e4-hoc-nghe-dai-hoc-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1KCcgn6HhBY2irE-2N65ly6JRl3jucoB1/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3467911"
     }
   ]
 }
