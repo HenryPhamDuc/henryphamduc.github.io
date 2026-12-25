@@ -6,8 +6,16 @@
 <atom:link href="https://henryphamduc.github.io/career-advice/feed-vi.xml" rel="self" type="application/rss+xml"/>
 <description>Podcast và sách nói hướng nghiệp từ bốn cổng kỹ thuật: Địa kỹ thuật, Chế tạo máy, ProBizIntel và Điều khiển quá trình.</description>
 <language>vi</language>
-<itunes:image href="https://media.rss.com/mot-doi-chuyen-ong/ep_cover_20261225_030750_34206d206ee49482602ef08faa698001.jpg"/>
+<itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261225_152009_99c14d633dac8ae44cecdc71c27345db.jpg"/>
 <itunes:explicit>false</itunes:explicit>
+<item>
+<title>Đóng Vòng Lặp Điều Khiển: Sự nghiệp điều khiển quá trình — Podcast S2E4: Phần tử cuối: cơ bắp của vòng lặp</title>
+<link>https://rss.com/podcasts/mot-doi-chuyen-ong/3467306</link><guid isPermaLink="true">https://rss.com/podcasts/mot-doi-chuyen-ong/3467306</guid>
+<pubDate>Fri, 25 Dec 2026 15:20:09 GMT</pubDate>
+<description>Đóng Vòng Lặp Điều Khiển: Sự nghiệp điều khiển quá trình — Podcast S2E4: Phần tử cuối: cơ bắp của vòng lặp</description>
+<enclosure url="https://archive.org/download/alex-process-control-final-elements-vi/process-podcast-s2e4-final-elements-vi.mp3" length="24379245" type="audio/mpeg"/>
+<itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261225_152009_99c14d633dac8ae44cecdc71c27345db.jpg"/>
+</item>
 <item>
 <title>Audio Book #4 — Đóng Vòng Lặp Điều Khiển: Cẩm nang nghề nghiệp cao cấp về Đo Lường và Điều Khiển</title>
 <link>https://rss.com/podcasts/mot-doi-chuyen-ong/3466494</link><guid isPermaLink="true">https://rss.com/podcasts/mot-doi-chuyen-ong/3466494</guid>

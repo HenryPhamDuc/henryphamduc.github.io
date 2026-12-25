@@ -959,6 +959,36 @@
       "archive_mp3": "https://archive.org/download/alex-process-control-close-the-loop-advanced-vi/process-audiobook-4-dong-vong-lap-dieu-khien-advanced-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1ROeePe6Mza0tucirD5raEj2Jriy4IY7U/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3466494"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 2,
+      "episode": 3,
+      "lang": "en",
+      "title": "Final Elements: The Muscles of the Loop",
+      "duration": "9 min",
+      "rss_season": 7,
+      "rss_episode": 7,
+      "archive_url": "https://archive.org/details/alex-process-control-final-elements-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-final-elements-en/process-podcast-s2e3-final-elements-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1EUT8FvqZQL35wMtlqNYDdHWBWhtiEQOe/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3467294"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 2,
+      "episode": 4,
+      "lang": "vi",
+      "title": "Phần tử cuối: cơ bắp của vòng lặp",
+      "duration": "10 min",
+      "rss_season": 7,
+      "rss_episode": 8,
+      "archive_url": "https://archive.org/details/alex-process-control-final-elements-vi",
+      "archive_mp3": "https://archive.org/download/alex-process-control-final-elements-vi/process-podcast-s2e4-final-elements-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1ZNuaUFke0UjBdgerSJplpjgUDF0dPFqU/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3467306"
     }
   ]
 }

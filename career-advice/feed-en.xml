@@ -6,8 +6,16 @@
 <atom:link href="https://henryphamduc.github.io/career-advice/feed-en.xml" rel="self" type="application/rss+xml"/>
 <description>Career-coaching podcasts and audiobooks from four engineering portals: Geotechnical, Machine Building, ProBizIntel and Process Control.</description>
 <language>en</language>
-<itunes:image href="https://media.rss.com/mot-doi-chuyen-ong/2026_12_24_23_14_36_0da4b1d0-9a1d-44c9-90fa-24b4d39c4e5e.jpg"/>
+<itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261225_151100_f3bcdb9ba5c2d6a31edcfc3c1f3f8e04.jpg"/>
 <itunes:explicit>false</itunes:explicit>
+<item>
+<title>Close the Loop: Process Control Careers — Podcast S2E3: Final Elements: The Muscles of the Loop</title>
+<link>https://rss.com/podcasts/mot-doi-chuyen-ong/3467294</link><guid isPermaLink="true">https://rss.com/podcasts/mot-doi-chuyen-ong/3467294</guid>
+<pubDate>Fri, 25 Dec 2026 15:11:00 GMT</pubDate>
+<description>Close the Loop: Process Control Careers — Podcast S2E3: Final Elements: The Muscles of the Loop</description>
+<enclosure url="https://archive.org/download/alex-process-control-final-elements-en/process-podcast-s2e3-final-elements-en.mp3" length="22027245" type="audio/mpeg"/>
+<itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261225_151100_f3bcdb9ba5c2d6a31edcfc3c1f3f8e04.jpg"/>
+</item>
 <item>
 <title>ProBizIntel: Heavy Industry Careers — Podcast S2E1: Unit Economics at the Plant Gate</title>
 <link>https://rss.com/podcasts/mot-doi-chuyen-ong/3466209</link><guid isPermaLink="true">https://rss.com/podcasts/mot-doi-chuyen-ong/3466209</guid>
