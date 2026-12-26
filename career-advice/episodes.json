@@ -1123,6 +1123,36 @@
       "archive_mp3": "https://archive.org/download/alex-process-control-the-signal-chain-vi/process-podcast-s2e6-the-signal-chain-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1Xr7FUjQBLGBH2gohozCv_rMdDZRI0Gge/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3469306"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 2,
+      "episode": 5,
+      "lang": "en",
+      "title": "Wireless Without Wishful Thinking",
+      "duration": "4 min",
+      "rss_season": 8,
+      "rss_episode": 8,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s2e5-en",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e5-en/geotechnical-podcast-s2e5-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/18E3E4udPbm5uYY6ySU9SpiWOI6K1Vz4m/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3469862"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 2,
+      "episode": 6,
+      "lang": "vi",
+      "title": "Không dây không mơ tưởng",
+      "duration": "3 min",
+      "rss_season": 8,
+      "rss_episode": 9,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s2e6-vi",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e6-vi/geotechnical-podcast-s2e6-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1r69qy6c0rA8ktPprl3MYtnv_exx-T7CR/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3469867"
     }
   ]
 }
