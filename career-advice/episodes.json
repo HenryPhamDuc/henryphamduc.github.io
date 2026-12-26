@@ -1049,6 +1049,20 @@
       "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e4-hoc-nghe-dai-hoc-vi/machine-podcast-s2e4-hoc-nghe-dai-hoc-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1KCcgn6HhBY2irE-2N65ly6JRl3jucoB1/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3467911"
+    },
+    {
+      "show": "geotechnical",
+      "type": "audiobook",
+      "book": 3,
+      "lang": "en",
+      "title": "Holding Water, Holding Trust: A Career Guide to Dam and Tailings Monitoring",
+      "duration": "60 min",
+      "rss_season": 8,
+      "rss_episode": 3,
+      "archive_url": "https://archive.org/details/alex-geotechnical-holding-water-holding-trust-en",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-holding-water-holding-trust-en/geotechnical-audiobook3-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1OtZ1sHC1Y5Lsa8qWtnwNA2ARffLZU8eq/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3468136"
     }
   ]
 }
