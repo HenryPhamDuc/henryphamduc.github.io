@@ -1063,6 +1063,36 @@
       "archive_mp3": "https://archive.org/download/alex-geotechnical-holding-water-holding-trust-en/geotechnical-audiobook3-en.mp3",
       "drive_url": "https://drive.google.com/file/d/1OtZ1sHC1Y5Lsa8qWtnwNA2ARffLZU8eq/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3468136"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 2,
+      "episode": 3,
+      "lang": "en",
+      "title": "Procurement Without Regret",
+      "duration": "9 min",
+      "rss_season": 8,
+      "rss_episode": 4,
+      "archive_url": "https://archive.org/details/alex-probizintel-procurement-without-regret-en",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-procurement-without-regret-en/probizintel-podcast-s2e3-procurement-without-regret-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1BOWlTMS4P6JJn08Lz36hsd2L1Hhtw4th/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3468850"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 2,
+      "episode": 4,
+      "lang": "vi",
+      "title": "Mua sắm không hối tiếc",
+      "duration": "9 min",
+      "rss_season": 8,
+      "rss_episode": 5,
+      "archive_url": "https://archive.org/details/alex-probizintel-procurement-without-regret-vi",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-procurement-without-regret-vi/probizintel-podcast-s2e4-procurement-without-regret-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1BOv1AiBT75sd1MiIKwEuM_JM6YtsZtL2/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3468855"
     }
   ]
 }
