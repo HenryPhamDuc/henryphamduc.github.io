@@ -1093,6 +1093,36 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-procurement-without-regret-vi/probizintel-podcast-s2e4-procurement-without-regret-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1BOv1AiBT75sd1MiIKwEuM_JM6YtsZtL2/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3468855"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 2,
+      "episode": 5,
+      "lang": "en",
+      "title": "The Signal Chain: From Physics to Screen",
+      "duration": "9 min",
+      "rss_season": 8,
+      "rss_episode": 6,
+      "archive_url": "https://archive.org/details/alex-process-control-the-signal-chain-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-the-signal-chain-en/process-podcast-s2e5-the-signal-chain-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1UyHFzCX59v_vTW58KsqDInP-IugiclT-/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3469299"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 2,
+      "episode": 6,
+      "lang": "vi",
+      "title": "Chuỗi tín hiệu: từ vật lý tới màn hình",
+      "duration": "10 min",
+      "rss_season": 8,
+      "rss_episode": 7,
+      "archive_url": "https://archive.org/details/alex-process-control-the-signal-chain-vi",
+      "archive_mp3": "https://archive.org/download/alex-process-control-the-signal-chain-vi/process-podcast-s2e6-the-signal-chain-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1Xr7FUjQBLGBH2gohozCv_rMdDZRI0Gge/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3469306"
     }
   ]
 }
