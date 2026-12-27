@@ -1183,6 +1183,36 @@
       "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e6-phong-van-dau-tien-vi/machine-podcast-s2e6-phong-van-dau-tien-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1PkmuFSvGqIIeJN4aO80I_MukeyQyL_5V/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3471098"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 2,
+      "episode": 5,
+      "lang": "en",
+      "title": "Contracts That Survive the Site",
+      "duration": "9 min",
+      "rss_season": 9,
+      "rss_episode": 2,
+      "archive_url": "https://archive.org/details/alex-probizintel-contracts-that-survive-the-site-en",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-contracts-that-survive-the-site-en/probizintel-podcast-s2e5-contracts-that-survive-the-site-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1EXUsr6hAGzKbZHOUa-eEOHeUpVsxAskl/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3471473"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 2,
+      "episode": 6,
+      "lang": "vi",
+      "title": "Hợp đồng sống sót qua hiện trường",
+      "duration": "9 min",
+      "rss_season": 9,
+      "rss_episode": 3,
+      "archive_url": "https://archive.org/details/alex-probizintel-contracts-that-survive-the-site-vi",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-contracts-that-survive-the-site-vi/probizintel-podcast-s2e6-contracts-that-survive-the-site-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1jHuiZY0dXwp_ui-Ka4zNtPe8cdv-GbRU/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3471479"
     }
   ]
 }
