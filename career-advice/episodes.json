@@ -1213,6 +1213,36 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-contracts-that-survive-the-site-vi/probizintel-podcast-s2e6-contracts-that-survive-the-site-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1jHuiZY0dXwp_ui-Ka4zNtPe8cdv-GbRU/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3471479"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 2,
+      "episode": 7,
+      "lang": "en",
+      "title": "PID and Dead Time: Tuning With Humility",
+      "duration": "9 min",
+      "rss_season": 9,
+      "rss_episode": 4,
+      "archive_url": "https://archive.org/details/alex-process-control-pid-and-dead-time-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-pid-and-dead-time-en/process-podcast-s2e7-pid-and-dead-time-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1xbVopBOPuuB9SHeUYJAWpiGjEFrYjQ1q/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3471878"
+    },
+    {
+      "show": "process-control",
+      "type": "podcast",
+      "season": 2,
+      "episode": 8,
+      "lang": "vi",
+      "title": "PID và thời gian chết: chỉnh định với khiêm tốn",
+      "duration": "10 min",
+      "rss_season": 9,
+      "rss_episode": 5,
+      "archive_url": "https://archive.org/details/alex-process-control-pid-and-dead-time-vi",
+      "archive_mp3": "https://archive.org/download/alex-process-control-pid-and-dead-time-vi/process-podcast-s2e8-pid-and-dead-time-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/15h9sWAEY5CrPQ4molckBw3JaRLhkw6-n/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3471888"
     }
   ]
 }
