@@ -1153,6 +1153,36 @@
       "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e6-vi/geotechnical-podcast-s2e6-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1r69qy6c0rA8ktPprl3MYtnv_exx-T7CR/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3469867"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 2,
+      "episode": 5,
+      "lang": "en",
+      "title": "The First Job Interview in a Machine Shop",
+      "duration": "4 min",
+      "rss_season": 8,
+      "rss_episode": 10,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s2e5-first-interview-en",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e5-first-interview-en/machine-podcast-s2e5-first-interview-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1AoXz8W65UusjtAKWDNjAuHiJG5Jwmqaa/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3471093"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 2,
+      "episode": 6,
+      "lang": "vi",
+      "title": "Buổi phỏng vấn đầu tiên trong xưởng cơ khí",
+      "duration": "4 min",
+      "rss_season": 9,
+      "rss_episode": 1,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s2e6-phong-van-dau-tien-vi",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e6-phong-van-dau-tien-vi/machine-podcast-s2e6-phong-van-dau-tien-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1PkmuFSvGqIIeJN4aO80I_MukeyQyL_5V/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3471098"
     }
   ]
 }
