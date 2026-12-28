@@ -1243,6 +1243,20 @@
       "archive_mp3": "https://archive.org/download/alex-process-control-pid-and-dead-time-vi/process-podcast-s2e8-pid-and-dead-time-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/15h9sWAEY5CrPQ4molckBw3JaRLhkw6-n/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3471888"
+    },
+    {
+      "show": "geotechnical",
+      "type": "audiobook",
+      "book": 4,
+      "lang": "vi",
+      "title": "Giữ Nước, Giữ Niềm Tin: Hướng dẫn nghề quan trắc đập và bãi thải quặng",
+      "duration": "60 min",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3472313",
+      "rss_season": 9,
+      "rss_episode": 6,
+      "archive_url": "https://archive.org/details/alex-geotechnical-holding-water-holding-trust-vi",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-holding-water-holding-trust-vi/geotechnical-audiobook4-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/16hWD2QddnFgseHOq3DuY5xt86LhkMxzy/view?usp=drivesdk"
     }
   ]
 }
