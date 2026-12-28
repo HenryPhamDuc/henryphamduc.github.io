@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Engineering Career Podcasts</title>
+<title>Engineering Career Podcasts — English Episodes Only</title>
 <link>https://henryphamduc.github.io/career-advice/podcasts.html</link>
 <atom:link href="https://henryphamduc.github.io/career-advice/feed-en.xml" rel="self" type="application/rss+xml"/>
-<description>Career-coaching podcasts and audiobooks from four engineering portals: Geotechnical, Machine Building, ProBizIntel and Process Control.</description>
+<description>Career-coaching podcasts and audiobooks from four engineering portals: Geotechnical, Machine Building, ProBizIntel and Process Control. English episodes only.</description>
 <language>en</language>
 <itunes:image href="https://henryphamduc.github.io/career-advice/cover-engineering-career-en.jpg"/>
-<image><url>https://henryphamduc.github.io/career-advice/cover-engineering-career-en.jpg</url><title>Engineering Career Podcasts</title><link>https://henryphamduc.github.io/career-advice/podcasts.html</link></image>
+<image><url>https://henryphamduc.github.io/career-advice/cover-engineering-career-en.jpg</url><title>Engineering Career Podcasts — English Episodes Only</title><link>https://henryphamduc.github.io/career-advice/podcasts.html</link></image>
 <itunes:explicit>false</itunes:explicit>
 <item>
 <title>Geotechnical Field Judgment — Podcast S2E7: Dams and Tailings, Where Patience Has Consequences</title>

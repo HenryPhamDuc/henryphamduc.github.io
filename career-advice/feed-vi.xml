@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Podcast nghề nghiệp kỹ thuật</title>
-<link>https://henryphamduc.github.io/career-advice/podcasts.html</link>
+<title>Podcast Nghề Nghiệp Kỹ Thuật — Chỉ Các Tập Tiếng Việt</title>
+<link>https://henryphamduc.github.io/vi/loi-khuyen-huong-nghiep/podcasts.html</link>
 <atom:link href="https://henryphamduc.github.io/career-advice/feed-vi.xml" rel="self" type="application/rss+xml"/>
-<description>Podcast và sách nói hướng nghiệp từ bốn cổng kỹ thuật: Địa kỹ thuật, Chế tạo máy, ProBizIntel và Điều khiển quá trình.</description>
+<description>Podcast và sách nói hướng nghiệp từ bốn cổng kỹ thuật: Địa kỹ thuật, Chế tạo máy, ProBizIntel và Điều khiển quá trình. Chỉ các tập tiếng Việt.</description>
 <language>vi</language>
 <itunes:image href="https://img.rss.com/mot-doi-chuyen-ong/672/ep_cover_20261225_152009_99c14d633dac8ae44cecdc71c27345db.jpg"/>
 <itunes:explicit>false</itunes:explicit>
