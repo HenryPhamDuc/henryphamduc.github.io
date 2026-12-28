@@ -1257,6 +1257,36 @@
       "archive_url": "https://archive.org/details/alex-geotechnical-holding-water-holding-trust-vi",
       "archive_mp3": "https://archive.org/download/alex-geotechnical-holding-water-holding-trust-vi/geotechnical-audiobook4-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/16hWD2QddnFgseHOq3DuY5xt86LhkMxzy/view?usp=drivesdk"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 2,
+      "episode": 7,
+      "lang": "en",
+      "title": "Dams and Tailings, Where Patience Has Consequences",
+      "duration": "4 min",
+      "rss_season": 9,
+      "rss_episode": 7,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s2e7-en",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e7-en/geotechnical-podcast-s2e7-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1FvqVmFcfaaluqHltX4piudAVY9anNzVT/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3476150"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 2,
+      "episode": 8,
+      "lang": "vi",
+      "title": "Đập và bãi thải quặng, nơi kiên nhẫn có hậu quả",
+      "duration": "4 min",
+      "rss_season": 9,
+      "rss_episode": 8,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s2e8-vi",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e8-vi/geotechnical-podcast-s2e8-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1iGtId-ijzI76EEXay7cUMqiS05m_kRb6/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3476164"
     }
   ]
 }
