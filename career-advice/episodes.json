@@ -1287,6 +1287,36 @@
       "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e8-vi/geotechnical-podcast-s2e8-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1iGtId-ijzI76EEXay7cUMqiS05m_kRb6/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3476164"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 2,
+      "episode": 7,
+      "lang": "en",
+      "title": "Reading Drawings Like a Machinist",
+      "duration": "3 min",
+      "rss_season": 9,
+      "rss_episode": 10,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s2e7-reading-drawings-en",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e7-reading-drawings-en/machine-podcast-s2e7-reading-drawings-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1V_lgl5nlXvILiOOG8Yv0KIx1V0NspQct/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3480859"
+    },
+    {
+      "show": "machine",
+      "type": "podcast",
+      "season": 2,
+      "episode": 8,
+      "lang": "vi",
+      "title": "Đọc bản vẽ như người thợ cơ khí",
+      "duration": "3 min",
+      "rss_season": 10,
+      "rss_episode": 1,
+      "archive_url": "https://archive.org/details/alex-machine-podcast-s2e8-doc-ban-ve-vi",
+      "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e8-doc-ban-ve-vi/machine-podcast-s2e8-doc-ban-ve-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1ewrehaqFT21dwPBlOtjZR5_CfpJUQTVb/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3480862"
     }
   ]
 }
