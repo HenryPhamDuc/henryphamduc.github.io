@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecosystem Directory — Henry Phạm Đức | GitHub Sites, RSS &amp; Archive.org</title>
+  <meta name="description" content="Unified ecosystem directory of Henry Phạm Đức: all GitHub Pages portals, mirrors, RSS podcast feeds, and Internet Archive collections." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%8C%90%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --eng: #0284c7;
+      --sci: #7c3aed;
+      --art: #15803d;
+      --rss: #ea580c;
+      --arc: #b45309;
+      --mir: #475569;
+      --radius: 14px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, .06), 0 4px 14px rgba(15, 23, 42, .04);
+      --shadow-hover: 0 8px 24px rgba(15, 23, 42, .09);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+    /* Header */
+    .topbar {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; padding: 12px 20px; max-width: 1180px; margin: 0 auto;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1rem; }
+    .brand-badge {
+      background: linear-gradient(135deg, #0c1e3e, #0f766e);
+      color: #fff; padding: 4px 10px; border-radius: 999px; font-size: 0.78rem; letter-spacing: .04em;
+    }
+    .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn-sm {
+      padding: 6px 12px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--surface); font-size: 0.84rem; font-weight: 600; cursor: pointer;
+      color: var(--ink); transition: all .15s ease;
+    }
+    .btn-sm:hover { border-color: var(--accent); color: var(--accent); }
+    .btn-sm.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #0c1e3e 0%, #123c52 55%, #0d5c56 100%);
+      color: #fff; padding: 48px 0 40px;
+    }
+    .hero-eyebrow {
+      font-size: 0.78rem; font-weight: 700; letter-spacing: .12em;
+      text-transform: uppercase; color: #5eead4; margin: 0 0 8px;
+    }
+    .hero h1 { margin: 0 0 12px; font-size: clamp(1.75rem, 3.2vw, 2.5rem); line-height: 1.15; }
+    .hero-sub { margin: 0 0 24px; max-width: 760px; color: #cbd5e1; font-size: 1.02rem; }
+    .stats-row {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px; margin-top: 20px;
+    }
+    .stat-box {
+      background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 12px; padding: 14px 16px;
+    }
+    .stat-num { font-size: 1.5rem; font-weight: 800; color: #5eead4; line-height: 1.1; }
+    .stat-lbl { font-size: 0.82rem; color: #e2e8f0; margin-top: 4px; }
+
+    /* Controls */
+    .controls {
+      background: var(--surface); border-bottom: 1px solid var(--border);
+      padding: 16px 0;
+    }
+    .controls-inner {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 12px; justify-content: space-between;
+    }
+    .search-box {
+      flex: 1 1 260px; max-width: 380px; position: relative;
+    }
+    .search-box input {
+      width: 100%; padding: 9px 14px 9px 36px; border-radius: 10px;
+      border: 1px solid var(--border); font-size: 0.92rem; font-family: inherit;
+      background: var(--bg); color: var(--ink);
+    }
+    .search-box input:focus { outline: none; border-color: var(--accent); background: #fff; }
+    .search-icon {
+      position: absolute; left: 11px; top: 50%; transform: translateY(-50%);
+      color: var(--subtle); font-size: 0.9rem; pointer-events: none;
+    }
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      padding: 7px 13px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--surface); font-size: 0.83rem; font-weight: 600;
+      color: var(--muted); cursor: pointer; transition: all .15s ease;
+    }
+    .pill:hover { border-color: var(--accent); color: var(--accent); }
+    .pill.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+    /* Sections */
+    .eco-section { padding: 36px 0 12px; }
+    .sec-head {
+      display: flex; align-items: baseline; justify-content: space-between;
+      gap: 12px; margin-bottom: 16px; border-bottom: 1px solid var(--border); padding-bottom: 10px;
+    }
+    .sec-title { margin: 0; font-size: 1.25rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+    .sec-count { font-size: 0.82rem; font-weight: 600; color: var(--subtle); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 18px 20px;
+      box-shadow: var(--shadow); display: flex; flex-direction: column;
+      justify-content: space-between; gap: 14px;
+      transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+      border-top: 3px solid var(--cat-color, var(--accent));
+    }
+    .card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+    .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .tag {
+      display: inline-block; font-size: 0.72rem; font-weight: 700;
+      text-transform: uppercase; letter-spacing: .06em;
+      padding: 3px 9px; border-radius: 999px;
+      background: var(--surface-alt); color: var(--cat-color, var(--accent));
+    }
+    .domain-url {
+      font-size: 0.78rem; font-weight: 600; color: var(--subtle);
+      word-break: break-all; text-align: right;
+    }
+    .card h3 { margin: 8px 0 6px; font-size: 1.08rem; font-weight: 700; }
+    .card p { margin: 0; font-size: 0.9rem; color: var(--muted); }
+    .card-links { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 4px; }
+    .link-btn {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 6px 11px; border-radius: 8px; font-size: 0.81rem; font-weight: 600;
+      background: var(--surface-alt); color: var(--ink); border: 1px solid var(--border);
+      transition: all .15s ease;
+    }
+    .link-btn.primary {
+      background: var(--cat-color, var(--accent)); color: #fff; border-color: transparent;
+    }
+    .link-btn:hover { opacity: .9; transform: translateY(-1px); }
+
+    .hidden { display: none !important; }
+    .empty-state {
+      text-align: center; padding: 48px 20px; color: var(--subtle);
+      background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius);
+      margin: 24px 0;
+    }
+
+    footer {
+      margin-top: 48px; padding: 28px 0; border-top: 1px solid var(--border);
+      background: var(--surface); color: var(--subtle); font-size: 0.86rem; text-align: center;
+    }
+    [data-lang="vi"] .en-only { display: none; }
+    [data-lang="en"] .vi-only { display: none; }
+  </style>
+</head>
+<body data-lang="en">
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="../" class="brand">
+      <span class="brand-badge">ECOPAGE</span>
+      <span>Henry Phạm Đức</span>
+    </a>
+    <div class="top-actions">
+      <a href="../" class="btn-sm">← <span class="en-only">Main Hub</span><span class="vi-only">Trang chủ</span></a>
+      <a href="../vi/" class="btn-sm">VI Hub</a>
+      <a href="../es/" class="btn-sm">ES Hub</a>
+      <button id="langToggle" class="btn-sm active" type="button">EN / VI</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <p class="hero-eyebrow">
+      <span class="en-only">Unified Digital Ecosystem · Directory &amp; Index</span>
+      <span class="vi-only">Hệ Sinh Thái Số Hợp Nhất · Danh Mục &amp; Mục Lục</span>
+    </p>
+    <h1>
+      <span class="en-only">GitHub Portals, RSS Podcasts &amp; Archive.org</span>
+      <span class="vi-only">Hệ Thống GitHub Sites, Podcast RSS &amp; Kho Lưu Trữ Archive.org</span>
+    </h1>
+    <p class="hero-sub">
+      <span class="en-only">One structured index linking every live bilingual knowledge portal, engineering field guide, mirror, RSS audio feed, and Internet Archive media collection across the ecosystem.</span>
+      <span class="vi-only">Mục lục tổng hợp kết nối toàn bộ các cổng tri thức song ngữ, cẩm nang kỹ thuật, trang dự phòng (mirror), kênh RSS Podcast và bộ sưu tập đa phương tiện trên Internet Archive.</span>
+    </p>
+    <div class="stats-row">
+      <div class="stat-box">
+        <div class="stat-num">13</div>
+        <div class="stat-lbl"><span class="en-only">Primary GitHub Portals</span><span class="vi-only">Cổng GitHub Chính</span></div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">5</div>
+        <div class="stat-lbl"><span class="en-only">Live Mirror Domains</span><span class="vi-only">Tên Miền Mirror</span></div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">6+</div>
+        <div class="stat-lbl"><span class="en-only">RSS &amp; Podcast Feeds</span><span class="vi-only">Kênh RSS &amp; Podcast</span></div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">4</div>
+        <div class="stat-lbl"><span class="en-only">Archive.org Media Pillars</span><span class="vi-only">Kho Lưu Trữ Archive.org</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="controls">
+  <div class="container controls-inner">
+    <div class="search-box">
+      <span class="search-icon">🔍</span>
+      <input id="searchInput" type="search" placeholder="Search portals, RSS feeds, topics..." aria-label="Search ecosystem" />
+    </div>
+    <div class="filter-pills" role="tablist" aria-label="Filter ecosystem">
+      <button class="pill active" data-filter="all" type="button"><span class="en-only">All</span><span class="vi-only">Tất cả</span></button>
+      <button class="pill" data-filter="engineering" type="button"><span class="en-only">Engineering &amp; Capital</span><span class="vi-only">Kỹ thuật &amp; Dự án</span></button>
+      <button class="pill" data-filter="science" type="button"><span class="en-only">Science &amp; Open Ed</span><span class="vi-only">Khoa học &amp; Giáo dục</span></button>
+      <button class="pill" data-filter="culture" type="button"><span class="en-only">Văn · Thể · Mỹ</span><span class="vi-only">Văn · Thể · Mỹ</span></button>
+      <button class="pill" data-filter="rss" type="button">RSS &amp; Podcasts</button>
+      <button class="pill" data-filter="archive" type="button">Archive.org</button>
+      <button class="pill" data-filter="mirror" type="button"><span class="en-only">Mirrors</span><span class="vi-only">Mirror</span></button>
+    </div>
+  </div>
+</div>
+
+<main class="container" id="ecoMain">
+
+  <!-- 1. ENGINEERING & CAPITAL -->
+  <section class="eco-section" data-group="engineering">
+    <div class="sec-head">
+      <h2 class="sec-title">⚙️ <span class="en-only">Engineering, Capital &amp; Project Systems</span><span class="vi-only">Kỹ Thuật, Vốn Công Nghiệp &amp; Quản Lý Dự Án</span></h2>
+      <span class="sec-count">6 <span class="en-only">portals</span><span class="vi-only">cổng</span></span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="engineering" style="--cat-color: var(--accent)">
+        <div>
+          <div class="card-top"><span class="tag">Central Hub</span><span class="domain-url">henryphamduc.github.io</span></div>
+          <h3>Henry Phạm Đức — Personal Portal</h3>
+          <p class="en-only">Main multilingual hub (EN / VI / ES) uniting industrial capital, geotechnics, process control, machine building, tennis biomechanics, and Tai Chi science.</p>
+          <p class="vi-only">Cổng trung tâm đa ngôn ngữ (EN / VI / ES) kết nối vốn công nghiệp, địa kỹ thuật, điều khiển quá trình, chế tạo máy, cơ sinh học tennis và thái cực quyền.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://henryphamduc.github.io/" target="_blank" rel="noopener">EN ↗</a>
+          <a class="link-btn" href="https://henryphamduc.github.io/vi/" target="_blank" rel="noopener">VI ↗</a>
+          <a class="link-btn" href="https://henryphamduc.github.io/es/" target="_blank" rel="noopener">ES ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="engineering" style="--cat-color: var(--eng)">
+        <div>
+          <div class="card-top"><span class="tag">Machine Building</span><span class="domain-url">machine-ctm.github.io</span></div>
+          <h3>Machine-CTM — Chế Tạo Máy</h3>
+          <p class="en-only">Bilingual field guide to precision machining, CNC, forming, welding, metrology, and Groover modern manufacturing — the mechanical body for control loops.</p>
+          <p class="vi-only">Cẩm nang song ngữ chế tạo máy, gia công CNC, tạo hình, hàn, đo lường chính xác và giáo trình Groover — phần "thể xác" cho các vòng điều khiển.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://machine-ctm.github.io/" target="_blank" rel="noopener">Visit Site ↗</a>
+          <a class="link-btn" href="https://machine-ctm.github.io/vi/books/" target="_blank" rel="noopener">VI Books ↗</a>
+          <a class="link-btn" href="https://machine-ctm.github.io/feed.xml" target="_blank" rel="noopener">RSS ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="engineering" style="--cat-color: var(--eng)">
+        <div>
+          <div class="card-top"><span class="tag">Process Control</span><span class="domain-url">pro-instcontrol.github.io</span></div>
+          <h3>Process Instrumentation &amp; Control</h3>
+          <p class="en-only">Bilingual field guide covering industrial sensors (pressure, flow, level, temperature), PID tuning, PLC/SCADA, and functional safety (SIS/SIL) — the plant brain.</p>
+          <p class="vi-only">Cẩm nang đo lường và điều khiển quá trình: cảm biến công nghiệp, vòng lặp PID, PLC/SCADA và an toàn chức năng SIS/SIL — "bộ não" của nhà máy.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://pro-instcontrol.github.io/" target="_blank" rel="noopener">Visit Site ↗</a>
+          <a class="link-btn" href="https://pro-instcontrol.github.io/safety.html" target="_blank" rel="noopener">SIS / SIL ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="engineering" style="--cat-color: #6b5aa8">
+        <div>
+          <div class="card-top"><span class="tag">Capital &amp; Strategy</span><span class="domain-url">probizintel.github.io</span></div>
+          <h3>ProBizIntel · GrandBizPlan</h3>
+          <p class="en-only">Heavy industrial project intelligence: economic value chain, IT/OT/AI convergence, PAC&amp;I delivery lifecycle, energy capital strategy, and risk matrices.</p>
+          <p class="vi-only">Trí tuệ dự án công nghiệp nặng: chuỗi giá trị kinh tế, hội tụ IT/OT/AI, vòng đời bàn giao PAC&amp;I, chiến lược vốn năng lượng và quản trị rủi ro.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://probizintel.github.io/" target="_blank" rel="noopener">Visit Site ↗</a>
+          <a class="link-btn" href="https://probizintel.github.io/#convergence" target="_blank" rel="noopener">IT/OT/AI ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="engineering" style="--cat-color: #c2410c">
+        <div>
+          <div class="card-top"><span class="tag">Geotechnics</span><span class="domain-url">geoinst.github.io</span></div>
+          <h3>Geotechnical Instrumentation KB</h3>
+          <p class="en-only">Subsurface monitoring field library: 16 reference manuals, 20 field applications, ADAQS IIoT telemetry, dam safety, and GTI Doctor AI diagnostics.</p>
+          <p class="vi-only">Thư viện quan trắc địa kỹ thuật: 16 sổ tay chuẩn, 20 lĩnh vực hiện trường, hệ thống đo tự động ADAQS IIoT, an toàn đập và chẩn đoán GTI Doctor.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://geoinst.github.io/" target="_blank" rel="noopener">EN ↗</a>
+          <a class="link-btn" href="https://geoinst.github.io/vi/" target="_blank" rel="noopener">VI ↗</a>
+          <a class="link-btn" href="https://geoinst.github.io/gti-doctor/" target="_blank" rel="noopener">GTI Doctor ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="engineering" style="--cat-color: #0369a1">
+        <div>
+          <div class="card-top"><span class="tag">Project Management</span><span class="domain-url">propmworld.github.io</span></div>
+          <h3>ProPMworld — Project &amp; Program Intelligence</h3>
+          <p class="en-only">Structured project &amp; program management frameworks, PMBOK 8th Edition guides, mindmaps, and bilingual PMP/PMBOK podcasts &amp; audiobooks.</p>
+          <p class="vi-only">Hệ thống quản lý dự án và chương trình: tài liệu PMBOK ấn bản 8, sơ đồ tư duy và chuỗi podcast, sách nói PMP/PMBOK song ngữ.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://propmworld.github.io/" target="_blank" rel="noopener">Visit Site ↗</a>
+          <a class="link-btn" href="https://propmworld.github.io/podcast/" target="_blank" rel="noopener">Podcast EN ↗</a>
+          <a class="link-btn" href="https://propmworld.github.io/vi/podcast/" target="_blank" rel="noopener">Podcast VI ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 2. SCIENCE & OPEN EDUCATION -->
+  <section class="eco-section" data-group="science">
+    <div class="sec-head">
+      <h2 class="sec-title">🔬 <span class="en-only">Science, Open Education &amp; Esotericism</span><span class="vi-only">Khoa Học, Giáo Dục Mở &amp; Huyền Học</span></h2>
+      <span class="sec-count">3 <span class="en-only">portals</span><span class="vi-only">cổng</span></span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="science" style="--cat-color: var(--sci)">
+        <div>
+          <div class="card-top"><span class="tag">Open Textbooks</span><span class="domain-url">openstax-viet.github.io</span></div>
+          <h3>OpenStax Việt — Sách Giáo Khoa &amp; Sách Nói</h3>
+          <p class="en-only">Vietnamese localization of OpenStax open textbooks, audiobooks, and companion open courses supporting learners across STEM and business.</p>
+          <p class="vi-only">Kho sách giáo khoa mở OpenStax tiếng Việt, sách nói và các khóa học mở đi kèm giúp người học tiếp cận tri thức chuẩn quốc tế bằng tiếng Việt.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://openstax-viet.github.io/" target="_blank" rel="noopener">Visit Site ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="science" style="--cat-color: #059669">
+        <div>
+          <div class="card-top"><span class="tag">Biology &amp; Ecology</span><span class="domain-url">bioworld-life.github.io</span></div>
+          <h3>BioWorld — Biology, Ecology &amp; Big History</h3>
+          <p class="en-only">Accessible Vietnamese and English explorations of biology, ecosystems, environmental interdependence, and how living systems connect.</p>
+          <p class="vi-only">Cổng sinh học, hệ sinh thái, lịch sử tự nhiên và môi trường sống bằng tiếng Việt dễ đọc — hiểu thế giới để giữ gìn ngôi nhà chung.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://bioworld-life.github.io/" target="_blank" rel="noopener">Visit Site ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="science" style="--cat-color: #6d28d9">
+        <div>
+          <div class="card-top"><span class="tag">Eastern Philosophy</span><span class="domain-url">esotericism-huyenhoc.github.io</span></div>
+          <h3>Spirit World — Esotericism (Huyền Học)</h3>
+          <p class="en-only">Structured study of classical Eastern metaphysics — I Ching (Kinh Dịch), Yin-Yang &amp; Five Elements, Feng Shui, and contemplative breathwork.</p>
+          <p class="vi-only">Không gian nghiên cứu Kinh Dịch, Âm Dương Ngũ Hành, Phong Thủy, Tử Vi, Tứ Trụ và thiền định dưới góc nhìn hệ thống thời đại AI.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://esotericism-huyenhoc.github.io/" target="_blank" rel="noopener">Visit Site ↗</a>
+          <a class="link-btn" href="https://esotericism-huyenhoc.github.io/podcast/" target="_blank" rel="noopener">Podcast ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 3. VAN - THE - MY (CULTURE, SPORTS, ARTS) -->
+  <section class="eco-section" data-group="culture">
+    <div class="sec-head">
+      <h2 class="sec-title">🎨 <span class="en-only">Văn · Thể · Mỹ — Culture, Sports &amp; Arts</span><span class="vi-only">Văn · Thể · Mỹ — Văn Hóa, Thể Thao &amp; Nghệ Thuật</span></h2>
+      <span class="sec-count">4 <span class="en-only">portals</span><span class="vi-only">cổng</span></span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="culture" style="--cat-color: #b91c1c">
+        <div>
+          <div class="card-top"><span class="tag">Văn · Culture</span><span class="domain-url">myvietnam.github.io</span></div>
+          <h3>MyVietnam — Vietnam Culture Library</h3>
+          <p class="en-only">Bilingual cultural knowledge base preserving Vietnamese heritage, literature, history, and traditions for global generations.</p>
+          <p class="vi-only">Thư viện tri thức song ngữ gìn giữ văn hóa, văn học, lịch sử và tinh thần Việt Nam cho các thế hệ trong và ngoài nước.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://myvietnam.github.io/" target="_blank" rel="noopener">Visit Site ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="culture" style="--cat-color: var(--art)">
+        <div>
+          <div class="card-top"><span class="tag">Thể · Tennis</span><span class="domain-url">tenniskb.github.io</span></div>
+          <h3>TennisKB — Tennis Unified Library</h3>
+          <p class="en-only">800+ bilingual articles, 62 mathematical biomechanics formulas, kinetic chain breakdowns, flipbooks, and AI video analysis.</p>
+          <p class="vi-only">Thư viện tennis song ngữ với hơn 800 bài viết, 62 công thức cơ sinh học, chuỗi động học và phân tích video bằng AI.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://tenniskb.github.io/" target="_blank" rel="noopener">TennisKB ↗</a>
+          <a class="link-btn" href="https://henryphamduc.github.io/tennis-future-lab/" target="_blank" rel="noopener">Future Lab ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="culture" style="--cat-color: #dc2626">
+        <div>
+          <div class="card-top"><span class="tag">Thể · Tai Chi</span><span class="domain-url">taichinow.github.io</span></div>
+          <h3>TaichiNOW — Tai Chi &amp; Qigong Science</h3>
+          <p class="en-only">Global bilingual knowledge base for Yang-style Tai Chi, Qigong, fascial elasticity, rooting, Push-Hands, and a 103-episode audio series.</p>
+          <p class="vi-only">Cơ sở tri thức Thái Cực Quyền, Khí Công, sự đàn hồi cân cơ, trụ vững (enraizamiento/bám rễ) và chuỗi 103 tập podcast.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://taichinow.github.io/" target="_blank" rel="noopener">TaichiNOW ↗</a>
+          <a class="link-btn" href="https://taichinow.github.io/podcast/" target="_blank" rel="noopener">Podcast EN ↗</a>
+          <a class="link-btn" href="https://taichinow.github.io/vi/podcast/" target="_blank" rel="noopener">Podcast VI ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="culture" style="--cat-color: #d97706">
+        <div>
+          <div class="card-top"><span class="tag">Mỹ · Arts &amp; Music</span><span class="domain-url">arts-master.github.io</span></div>
+          <h3>Arts Master — Music, Guitar &amp; Photography</h3>
+          <p class="en-only">Dedicated to music theory, guitar practice, daily vocal training (Học Hát Thanh Nhạc Mỗi Ngày), drawing, and photography.</p>
+          <p class="vi-only">Không gian nghệ thuật: nhạc lý, luyện guitar, học hát thanh nhạc mỗi ngày, hội họa và nhiếp ảnh.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://arts-master.github.io/" target="_blank" rel="noopener">Visit Site ↗</a>
+          <a class="link-btn" href="https://arts-master.github.io/podcast/" target="_blank" rel="noopener">Podcasts ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 4. RSS & PODCAST FEEDS -->
+  <section class="eco-section" data-group="rss">
+    <div class="sec-head">
+      <h2 class="sec-title">🎙️ <span class="en-only">RSS Feeds &amp; Podcast Channels</span><span class="vi-only">Kênh Podcast &amp; Nguồn Cấp RSS</span></h2>
+      <span class="sec-count">7 <span class="en-only">feeds &amp; hubs</span><span class="vi-only">kênh</span></span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="rss" style="--cat-color: var(--rss)">
+        <div>
+          <div class="card-top"><span class="tag">RSS.com Feed</span><span class="domain-url">media.rss.com</span></div>
+          <h3>Taichi NOW Podcast Series</h3>
+          <p class="en-only">103-episode bilingual audio series on Tai Chi philosophy, Qigong breathwork, rooting, and longevity.</p>
+          <p class="vi-only">Chuỗi podcast 103 tập về triết lý Thái Cực Quyền, khí công, hơi thở và dưỡng sinh.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://media.rss.com/taichi-now-podcast-series/feed.xml" target="_blank" rel="noopener">RSS XML ↗</a>
+          <a class="link-btn" href="https://taichinow.github.io/podcast/" target="_blank" rel="noopener">Web Player ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="rss" style="--cat-color: var(--rss)">
+        <div>
+          <div class="card-top"><span class="tag">RSS.com Show</span><span class="domain-url">rss.com/podcasts</span></div>
+          <h3>Một Đời Chuyển Động / The Power of Now</h3>
+          <p class="en-only">Reflections on lifelong movement, athletic mindset, and engineering discipline across borders.</p>
+          <p class="vi-only">Podcast "Một Đời Chuyển Động" — những suy ngẫm về vận động, thể thao và hành trình kỹ sư qua nhiều chặng đường.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://rss.com/podcasts/the-power-of-now/" target="_blank" rel="noopener">Podcast Show ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="rss" style="--cat-color: var(--rss)">
+        <div>
+          <div class="card-top"><span class="tag">Site RSS (EN/VI)</span><span class="domain-url">machine-ctm.github.io</span></div>
+          <h3>Machine-CTM Manufacturing Feeds</h3>
+          <p class="en-only">Pure English and Vietnamese RSS feeds for Groover manufacturing chapters, video lessons, and audiobooks.</p>
+          <p class="vi-only">Nguồn RSS tiếng Anh và tiếng Việt cập nhật các chương sách nói và bài giảng chế tạo máy.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://machine-ctm.github.io/feed.xml" target="_blank" rel="noopener">EN RSS XML ↗</a>
+          <a class="link-btn" href="https://machine-ctm.github.io/vi/feed.xml" target="_blank" rel="noopener">VI RSS XML ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="rss" style="--cat-color: var(--rss)">
+        <div>
+          <div class="card-top"><span class="tag">Site RSS</span><span class="domain-url">propmworld.github.io</span></div>
+          <h3>ProPMworld PMP &amp; PMBOK Podcast</h3>
+          <p class="en-only">Project management &amp; PMBOK audio briefings and Vietnamese audiobooks backed by Archive.org media.</p>
+          <p class="vi-only">Chuỗi podcast quản lý dự án PMP và sách nói PMBOK tiếng Việt lưu trữ trên Archive.org.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://propmworld.github.io/podcast/feed.xml" target="_blank" rel="noopener">RSS XML ↗</a>
+          <a class="link-btn" href="https://propmworld.github.io/podcast/" target="_blank" rel="noopener">EN Page ↗</a>
+          <a class="link-btn" href="https://propmworld.github.io/vi/podcast/" target="_blank" rel="noopener">VI Page ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="rss" style="--cat-color: var(--rss)">
+        <div>
+          <div class="card-top"><span class="tag">3 Arts RSS Feeds</span><span class="domain-url">arts-master.github.io</span></div>
+          <h3>Học Hát Thanh Nhạc, Guitar &amp; Drawing</h3>
+          <p class="en-only">Three dedicated RSS audio feeds on Arts Master: Daily Singing Lessons (Học Hát Thanh Nhạc Mỗi Ngày), Learn Guitar, and Learn to Draw.</p>
+          <p class="vi-only">Ba nguồn RSS trên Arts Master: Học Hát Thanh Nhạc Mỗi Ngày, Tự Học Guitar và Học Vẽ.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://arts-master.github.io/learn-to-sing/daily-singing-lessons/feed.xml" target="_blank" rel="noopener">Singing RSS ↗</a>
+          <a class="link-btn" href="https://arts-master.github.io/learn-guitar/feed.xml" target="_blank" rel="noopener">Guitar RSS ↗</a>
+          <a class="link-btn" href="https://arts-master.github.io/learn-to-draw/feed.xml" target="_blank" rel="noopener">Drawing RSS ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="rss" style="--cat-color: var(--rss)">
+        <div>
+          <div class="card-top"><span class="tag">Biomechanics &amp; AI</span><span class="domain-url">tennis-future-lab</span></div>
+          <h3>Tennis Future Lab</h3>
+          <p class="en-only">AI-assisted tennis biomechanics analysis, stroke kinematics, and audio/visual coaching breakdowns.</p>
+          <p class="vi-only">Phân tích cơ sinh học tennis ứng dụng AI, chuỗi động học cú đánh và bài giảng huấn luyện trực quan.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://henryphamduc.github.io/tennis-future-lab/" target="_blank" rel="noopener">Open Lab ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="rss" style="--cat-color: var(--rss)">
+        <div>
+          <div class="card-top"><span class="tag">Podcast Hub</span><span class="domain-url">esotericism-huyenhoc.github.io</span></div>
+          <h3>Spirit World / Kinh Dịch Podcast</h3>
+          <p class="en-only">Audio dialogues exploring classical Eastern philosophy, I Ching principles, and contemplative practice.</p>
+          <p class="vi-only">Các tập đối thoại âm thanh về Kinh Dịch, triết lý phương Đông và ứng dụng trong đời sống hiện đại.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://esotericism-huyenhoc.github.io/podcast/" target="_blank" rel="noopener">Podcast Hub ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 5. ARCHIVE.ORG COLLECTIONS -->
+  <section class="eco-section" data-group="archive">
+    <div class="sec-head">
+      <h2 class="sec-title">🏛️ <span class="en-only">Archive.org Media Pillars &amp; Public Items</span><span class="vi-only">Kho Lưu Trữ Internet Archive (Archive.org)</span></h2>
+      <span class="sec-count">4 <span class="en-only">collections</span><span class="vi-only">nhóm kho</span></span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="archive" style="--cat-color: var(--arc)">
+        <div>
+          <div class="card-top"><span class="tag">General &amp; Engineering</span><span class="domain-url">archive.org</span></div>
+          <h3>General Media, Books &amp; Engineering CDs</h3>
+          <p class="en-only">Hosts open engineering audiobooks, Groover manufacturing chapters, PMBOK audio media, and general reference CDs.</p>
+          <p class="vi-only">Lưu trữ sách nói kỹ thuật, các chương chế tạo máy Groover, dữ liệu âm thanh PMBOK và đĩa CD tư liệu tổng hợp.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://archive.org/details/machine-ctm-mfg-fundamental-manufacturing-processes" target="_blank" rel="noopener">Machine-CTM Media ↗</a>
+          <a class="link-btn" href="https://archive.org/details/propmworld-podcast-media" target="_blank" rel="noopener">ProPMworld Media ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="archive" style="--cat-color: var(--arc)">
+        <div>
+          <div class="card-top"><span class="tag">Tai Chi Archive</span><span class="domain-url">archive.org</span></div>
+          <h3>Tai Chi &amp; Qigong Audio / CDs</h3>
+          <p class="en-only">Permanent audio preservation for TaichiNOW podcast episodes, guided Qigong sessions, and martial classics.</p>
+          <p class="vi-only">Kho lưu trữ âm thanh vĩnh viễn cho các tập podcast TaichiNOW, bài tập Khí Công và tư liệu Thái Cực Quyền.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://archive.org/search?query=taichinow-podcast" target="_blank" rel="noopener">Search Taichi Archive ↗</a>
+          <a class="link-btn" href="https://taichinow.github.io/podcast/" target="_blank" rel="noopener">Listen on Site ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="archive" style="--cat-color: var(--arc)">
+        <div>
+          <div class="card-top"><span class="tag">Tennis Archive</span><span class="domain-url">archive.org</span></div>
+          <h3>Tennis Biomechanics &amp; Coaching CDs</h3>
+          <p class="en-only">Archival storage for tennis biomechanics visual guides, coaching audio, and reference media.</p>
+          <p class="vi-only">Kho lưu trữ tư liệu cơ sinh học tennis, tài liệu huấn luyện và các bộ CD tham khảo.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://tenniskb.github.io/" target="_blank" rel="noopener">TennisKB Portal ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="archive" style="--cat-color: var(--arc)">
+        <div>
+          <div class="card-top"><span class="tag">Music &amp; Karaoke</span><span class="domain-url">archive.org</span></div>
+          <h3>MV Vietnam Music &amp; Karaoke Archive</h3>
+          <p class="en-only">Dedicated media archive for Vietnamese music videos, karaoke tracks, and vocal practice accompaniment.</p>
+          <p class="vi-only">Kho lưu trữ MV nhạc Việt, nhạc nền karaoke và tư liệu luyện thanh nhạc.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://arts-master.github.io/podcast/" target="_blank" rel="noopener">Arts Master Audio ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 6. MIRRORS -->
+  <section class="eco-section" data-group="mirror">
+    <div class="sec-head">
+      <h2 class="sec-title">🪞 <span class="en-only">High-Availability Mirror Domains</span><span class="vi-only">Các Tên Miền Dự Phòng (Mirrors)</span></h2>
+      <span class="sec-count">5 <span class="en-only">mirrors</span><span class="vi-only">trang</span></span>
+    </div>
+    <div class="grid">
+
+      <article class="card" data-cat="mirror" style="--cat-color: var(--mir)">
+        <div>
+          <div class="card-top"><span class="tag">Geotech Mirror</span><span class="domain-url">rstaffinity.github.io</span></div>
+          <h3>RST Affinity — Geotechnical KB Mirror</h3>
+          <p class="en-only">Dual-cluster mirror of the Geotechnical Instrumentation Knowledge Base (root and /geoinst/ path).</p>
+          <p class="vi-only">Bản sao dự phòng của Thư viện Quan trắc Địa kỹ thuật (cả trang gốc và đường dẫn /geoinst/).</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://rstaffinity.github.io/" target="_blank" rel="noopener">Root Mirror ↗</a>
+          <a class="link-btn" href="https://rstaffinity.github.io/geoinst/" target="_blank" rel="noopener">/geoinst/ ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="mirror" style="--cat-color: var(--mir)">
+        <div>
+          <div class="card-top"><span class="tag">Tennis Mirrors</span><span class="domain-url">tennis-unified · protennis-player</span></div>
+          <h3>Tennis Unified &amp; ProTennis Player</h3>
+          <p class="en-only">Companion and mirror endpoints for the Tennis Unified Library and stroke biomechanics research.</p>
+          <p class="vi-only">Các tên miền song hành và dự phòng cho Thư viện Tennis và nghiên cứu cơ sinh học cú đánh.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://tennis-unified.github.io/" target="_blank" rel="noopener">tennis-unified ↗</a>
+          <a class="link-btn" href="https://protennis-player.github.io/" target="_blank" rel="noopener">protennis-player ↗</a>
+        </div>
+      </article>
+
+      <article class="card" data-cat="mirror" style="--cat-color: var(--mir)">
+        <div>
+          <div class="card-top"><span class="tag">Tai Chi Mirror</span><span class="domain-url">taichikb.github.io</span></div>
+          <h3>TaichiKB — TaichiNOW Mirror</h3>
+          <p class="en-only">Synchronized mirror of the TaichiNOW knowledge base, curriculum, and 103-episode podcast archive.</p>
+          <p class="vi-only">Bản sao đồng bộ của hệ thống tri thức TaichiNOW và chuỗi 103 tập podcast Thái Cực Quyền.</p>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://taichikb.github.io/" target="_blank" rel="noopener">taichikb.github.io ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <div id="emptyState" class="empty-state hidden">
+    <span class="en-only">No ecosystem portals match your search filter.</span>
+    <span class="vi-only">Không tìm thấy trang nào phù hợp với từ khóa lọc.</span>
+  </div>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Henry Phạm Đức · Ecosystem Directory — GitHub Pages, RSS Feeds &amp; Internet Archive.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    const langBtn = document.getElementById('langToggle');
+    const searchInput = document.getElementById('searchInput');
+    const pills = Array.from(document.querySelectorAll('.pill'));
+    const cards = Array.from(document.querySelectorAll('.card'));
+    const sections = Array.from(document.querySelectorAll('.eco-section'));
+    const emptyState = document.getElementById('emptyState');
+
+    let activeFilter = 'all';
+
+    langBtn.addEventListener('click', () => {
+      const next = document.body.getAttribute('data-lang') === 'en' ? 'vi' : 'en';
+      document.body.setAttribute('data-lang', next);
+      searchInput.placeholder = next === 'vi'
+        ? 'Tìm cổng tri thức, kênh RSS, chủ đề...'
+        : 'Search portals, RSS feeds, topics...';
+    });
+
+    function applyFilter() {
+      const q = searchInput.value.trim().toLowerCase();
+      let visibleTotal = 0;
+
+      cards.forEach(card => {
+        const cat = card.getAttribute('data-cat');
+        const matchesCat = activeFilter === 'all' || cat === activeFilter;
+        const matchesText = !q || card.textContent.toLowerCase().includes(q);
+        const show = matchesCat && matchesText;
+        card.classList.toggle('hidden', !show);
+        if (show) visibleTotal++;
+      });
+
+      sections.forEach(sec => {
+        const hasVisible = sec.querySelectorAll('.card:not(.hidden)').length > 0;
+        sec.classList.toggle('hidden', !hasVisible);
+      });
+
+      emptyState.classList.toggle('hidden', visibleTotal > 0);
+    }
+
+    pills.forEach(p => {
+      p.addEventListener('click', () => {
+        pills.forEach(x => x.classList.remove('active'));
+        p.classList.add('active');
+        activeFilter = p.getAttribute('data-filter');
+        applyFilter();
+      });
+    });
+
+    searchInput.addEventListener('input', applyFilter);
+  })();
+</script>
+</body>
+</html>
