@@ -8,29 +8,29 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%8C%90%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --surface-alt: #f1f5f9;
-      --ink: #0f172a;
-      --muted: #475569;
-      --subtle: #64748b;
-      --border: #e2e8f0;
-      --accent: #0f766e;
-      --eng: #0284c7;
-      --cap: #6b5aa8;
-      --geo: #c2410c;
-      --sci: #059669;
-      --eso: #7c3aed;
-      --art: #15803d;
-      --rss: #ea580c;
-      --arc: #b45309;
-      --mir: #475569;
+      --bg: #0c0d0f;
+      --surface: #15171a;
+      --surface-alt: #1e2126;
+      --ink: #f4efe6;
+      --muted: #c9c2b4;
+      --subtle: #a39d90;
+      --border: #2b2e33;
+      --accent: #e08a52;
+      --eng: #5eb2e8;
+      --cap: #b3a6e8;
+      --geo: #f08a4b;
+      --sci: #3ecf8e;
+      --eso: #b794f6;
+      --art: #5ec46a;
+      --rss: #f59e5b;
+      --arc: #e0aa4e;
+      --mir: #a8b0ba;
       --radius: 14px;
-      --shadow: 0 1px 3px rgba(15, 23, 42, .06), 0 4px 14px rgba(15, 23, 42, .04);
-      --shadow-hover: 0 8px 24px rgba(15, 23, 42, .09);
+      --shadow: 0 1px 3px rgba(0,0,0,.5), 0 4px 14px rgba(0,0,0,.35);
+      --shadow-hover: 0 10px 28px rgba(0,0,0,.55);
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -48,7 +48,7 @@
     /* Header */
     .topbar {
       position: sticky; top: 0; z-index: 50;
-      background: rgba(255, 255, 255, 0.92);
+      background: rgba(12, 13, 15, 0.92);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -58,7 +58,7 @@
     }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1rem; }
     .brand-badge {
-      background: linear-gradient(135deg, #0c1e3e, #0f766e);
+      background: linear-gradient(135deg, #b96a38, #e08a52);
       color: #fff; padding: 4px 10px; border-radius: 999px; font-size: 0.76rem; letter-spacing: .05em;
     }
     .nav-pills { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
@@ -68,20 +68,20 @@
       color: var(--ink); transition: all .15s ease;
     }
     .btn-sm:hover { border-color: var(--accent); color: var(--accent); }
-    .btn-sm.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+    .btn-sm.active { background: var(--accent); color: #1a120b; border-color: var(--accent); }
 
     /* Hero */
     .hero {
-      background: radial-gradient(900px 420px at 80% -10%, rgba(20, 184, 166, .22), transparent),
-                  linear-gradient(135deg, #0c1e3e 0%, #123c52 55%, #0d5c56 100%);
+      background: radial-gradient(900px 420px at 80% -10%, rgba(224, 138, 82, .20), transparent),
+                  linear-gradient(135deg, #0c0d0f 0%, #17181c 55%, #241a12 100%);
       color: #fff; padding: 44px 0 36px;
     }
     .hero-eyebrow {
       font-size: 0.78rem; font-weight: 700; letter-spacing: .12em;
-      text-transform: uppercase; color: #5eead4; margin: 0 0 8px;
+      text-transform: uppercase; color: #e8a878; margin: 0 0 8px;
     }
     .hero h1 { margin: 0 0 12px; font-size: clamp(1.75rem, 3.2vw, 2.45rem); line-height: 1.15; }
-    .hero-sub { margin: 0 0 22px; max-width: 790px; color: #cbd5e1; font-size: 1rem; }
+    .hero-sub { margin: 0 0 22px; max-width: 790px; color: #d8d2c4; font-size: 1rem; }
     .stats-row {
       display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
       gap: 12px; margin-top: 16px;
@@ -90,7 +90,7 @@
       background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.14);
       border-radius: 12px; padding: 13px 16px;
     }
-    .stat-num { font-size: 1.45rem; font-weight: 800; color: #5eead4; line-height: 1.1; }
+    .stat-num { font-size: 1.45rem; font-weight: 800; color: #e8a878; line-height: 1.1; }
     .stat-lbl { font-size: 0.81rem; color: #e2e8f0; margin-top: 4px; }
 
     /* Mindmap Panel */
@@ -104,11 +104,11 @@
     .sec-sub { font-size: 0.86rem; color: var(--subtle); }
 
     .mindmap-card {
-      background: #0b1628;
+      background: #101215;
       border-radius: 18px;
       padding: 18px;
       box-shadow: var(--shadow-hover);
-      border: 1px solid #1e293b;
+      border: 1px solid var(--border);
       overflow-x: auto;
     }
     .mindmap-svg { width: 100%; min-width: 780px; height: auto; display: block; }
@@ -122,7 +122,7 @@
 
     /* Collapsible Knowledge Tree (learned from bioworld-life .bh-tl) */
     .tree-wrap {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px;
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 16px;
     }
     .tree-branch {
       background: var(--surface); border: 1px solid var(--border);
@@ -154,10 +154,10 @@
     }
     .conn-chip {
       display: inline-block; padding: 2px 8px; border-radius: 999px;
-      background: #fff; border: 1px solid var(--border); font-size: 0.76rem;
+      background: var(--surface-alt); border: 1px solid var(--border); font-size: 0.76rem;
       margin: 2px 4px 2px 0; color: var(--accent); font-weight: 600;
     }
-    .conn-chip:hover { border-color: var(--accent); background: #f0fdfa; }
+    .conn-chip:hover { border-color: var(--accent); background: #2a211a; }
 
     /* Controls */
     .controls {
@@ -173,7 +173,7 @@
       border: 1px solid var(--border); font-size: 0.92rem; font-family: inherit;
       background: var(--bg); color: var(--ink);
     }
-    .search-box input:focus { outline: none; border-color: var(--accent); background: #fff; }
+    .search-box input:focus { outline: none; border-color: var(--accent); background: var(--surface); }
     .search-icon {
       position: absolute; left: 11px; top: 50%; transform: translateY(-50%);
       color: var(--subtle); font-size: 0.9rem; pointer-events: none;
@@ -185,12 +185,12 @@
       color: var(--muted); cursor: pointer; transition: all .15s ease;
     }
     .pill:hover { border-color: var(--accent); color: var(--accent); }
-    .pill.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .pill.active { background: var(--accent); color: #1a120b; border-color: var(--accent); }
 
     /* Encyclopedia Cards */
     .eco-section { padding: 30px 0 10px; }
     .grid {
-      display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 16px;
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); gap: 16px;
     }
     .card {
       background: var(--surface); border: 1px solid var(--border);
@@ -202,7 +202,7 @@
       scroll-margin-top: 76px;
     }
     .card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
-    .card.highlight { box-shadow: 0 0 0 3px rgba(15, 118, 110, .28), var(--shadow-hover); }
+    .card.highlight { box-shadow: 0 0 0 3px rgba(224, 138, 82, .45), var(--shadow-hover); }
     .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
     .tag {
       display: inline-block; font-size: 0.72rem; font-weight: 700;
@@ -238,6 +238,9 @@
       margin-top: 48px; padding: 28px 0; border-top: 1px solid var(--border);
       background: var(--surface); color: var(--subtle); font-size: 0.86rem; text-align: center;
     }
+    .hero h1, .sec-title, .card h3, .tree-branch h3 { font-family: 'Playfair Display', 'Be Vietnam Pro', serif; letter-spacing: .01em; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    @media (max-width: 560px) { .container { padding: 0 14px; } .hero { padding: 32px 0 26px; } .card { padding: 16px; } .mindmap-card { padding: 10px; } }
     [data-lang="vi"] .en-only { display: none; }
     [data-lang="en"] .vi-only { display: none; }
   </style>
@@ -428,7 +431,7 @@
         <g class="mm-node" data-target="card-taichi">
           <rect x="40" y="465" width="240" height="74" rx="12" fill="#2b0a0a" stroke="#ef4444" stroke-width="1.8"/>
           <text x="160" y="489" text-anchor="middle" fill="#fca5a5" font-size="11" font-weight="700">VĂN · THỂ · MỸ</text>
-          <text x="160" y="510" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700">myvietnam · tenniskb · taichi · arts</text>
+          <text x="160" y="510" text-anchor="middle" fill="#fff" font-size="14.5" font-weight="700">myvietnam · tennis · taichi · arts</text>
           <text x="160" y="527" text-anchor="middle" fill="#fecaca" font-size="11" class="en-only">Culture · Kinetic Chain · Arts</text>
           <text x="160" y="527" text-anchor="middle" fill="#fecaca" font-size="11" class="vi-only">Văn Hóa · Chuỗi Động Học · Nghệ Thuật</text>
         </g>
@@ -494,7 +497,7 @@
               <div class="tree-detail">
                 <span class="en-only">Monitors dams, tunnels, and foundations over months and years using ADAQS IIoT telemetry and 16 field manuals.</span>
                 <span class="vi-only">Quan trắc đập, hầm và nền móng qua nhiều năm bằng hệ thống ADAQS IIoT và 16 sổ tay chuẩn.</span>
-                <div class="conn-line">⇄ <a class="conn-chip" href="#card-mir-geo">RST Affinity Mirror</a> <a class="conn-chip" href="#card-tennis">TennisKB (Ground Force)</a></div>
+                <div class="conn-line">⇄ <a class="conn-chip" href="#card-mir-geo">RST Affinity Mirror</a> <a class="conn-chip" href="#card-fb-tennis">Tennis Knowledgebase (Facebook)</a></div>
               </div>
             </details>
           </li>
@@ -571,10 +574,10 @@
         <ul class="tree-list">
           <li>
             <details class="tree-node" open>
-              <summary>9. Văn (MyVietnam) · Thể (TennisKB &amp; TaichiNOW) · Mỹ (Arts Master)</summary>
+              <summary>9. Văn (MyVietnam) · Thể (Tennis &amp; TaichiNOW) · Mỹ (Arts Master)</summary>
               <div class="tree-detail">
-                <span class="en-only">Cultural roots (MyVietnam), grounded kinetic chain (TennisKB), internal fascial feedback (TaichiNOW), and music/arts (Arts Master).</span>
-                <span class="vi-only">Gốc văn hóa (MyVietnam), chuỗi động học lực mặt đất (TennisKB), phản hồi cân cơ nội gia (TaichiNOW) và âm nhạc/mỹ thuật (Arts Master).</span>
+                <span class="en-only">Cultural roots (MyVietnam), grounded kinetic chain (Pro Tennis Player), internal fascial feedback (TaichiNOW), and music/arts (Arts Master).</span>
+                <span class="vi-only">Gốc văn hóa (MyVietnam), chuỗi động học lực mặt đất (Pro Tennis Player), phản hồi cân cơ nội gia (TaichiNOW) và âm nhạc/mỹ thuật (Arts Master).</span>
                 <div class="conn-line">⇄ <a class="conn-chip" href="#card-mir-ten">Tennis Mirrors</a> <a class="conn-chip" href="#card-mir-tai">TaichiKB Mirror</a></div>
               </div>
             </details>
@@ -689,7 +692,7 @@
           <h3>Geotechnical Instrumentation KB</h3>
           <p class="en-only">16 reference manuals, 20 field domains, ADAQS IIoT telemetry, dam safety, and GTI Doctor diagnostics — grounding mega-structures in soil and rock over long horizons.</p>
           <p class="vi-only">16 sổ tay chuẩn, 20 lĩnh vực hiện trường, hệ thống ADAQS IIoT, an toàn đập và chẩn đoán GTI Doctor — neo giữ công trình lớn vào đất đá.</p>
-          <div class="card-rel"><strong>Connects:</strong> RST Affinity Mirrors · Pro-InstControl · TennisKB (Ground Force)</div>
+          <div class="card-rel"><strong>Connects:</strong> RST Affinity Mirrors · Pro-InstControl · Tennis (Ground Force)</div>
         </div>
         <div class="card-links">
           <a class="link-btn primary" href="https://geoinst.github.io/" target="_blank" rel="noopener">EN ↗</a>
@@ -770,7 +773,7 @@
   <section class="eco-section" data-group="culture">
     <div class="sec-head">
       <h2 class="sec-title">🎨 <span class="en-only">Văn · Thể · Mỹ — Culture, Sports &amp; Arts</span><span class="vi-only">Văn · Thể · Mỹ — Văn Hóa, Thể Thao &amp; Nghệ Thuật</span></h2>
-      <span class="sec-sub">5 <span class="en-only">entries</span><span class="vi-only">mục từ</span></span>
+      <span class="sec-sub">6 <span class="en-only">entries</span><span class="vi-only">mục từ</span></span>
     </div>
     <div class="grid">
 
@@ -787,19 +790,6 @@
         </div>
       </article>
 
-      <article id="card-tennis" class="card" data-cat="culture" style="--cat-color: var(--art)">
-        <div>
-          <div class="card-top"><span class="tag">Thể · Tennis</span><span class="domain-url">tenniskb.github.io</span></div>
-          <h3>TennisKB — Tennis Unified Library</h3>
-          <p class="en-only">800+ bilingual articles, 62 mathematical biomechanics formulas, kinetic chain analysis, and AI video diagnostics — ground reaction force in athletic motion.</p>
-          <p class="vi-only">Hơn 800 bài viết, 62 công thức cơ sinh học, chuỗi động học và phân tích video AI — ứng dụng lực phản hồi mặt đất trong thể thao.</p>
-          <div class="card-rel"><strong>Connects:</strong> Tennis Mirrors · Geoinst (Ground Force) · TaichiNOW</div>
-        </div>
-        <div class="card-links">
-          <a class="link-btn primary" href="https://tenniskb.github.io/" target="_blank" rel="noopener">TennisKB ↗</a>
-          <a class="link-btn" href="https://henryphamduc.github.io/tennis-future-lab/" target="_blank" rel="noopener">Future Lab ↗</a>
-        </div>
-      </article>
 
       <article id="card-protennis" class="card" data-cat="culture" style="--cat-color: var(--art)">
         <div>
@@ -807,7 +797,7 @@
           <h3>Pro Tennis Player — Modern Tennis Techniques</h3>
           <p class="en-only">Tennis biomechanics and technical stroke research library, home of the Modern Tennis Techniques podcast — Episode 93, with English and Vietnamese feeds (101 / 97 episodes).</p>
           <p class="vi-only">Thư viện nghiên cứu cơ sinh học và kỹ thuật cú đánh tennis, nơi phát podcast Kỹ Thuật Tennis Hiện Đại — Tập 93, với nguồn tiếng Anh và tiếng Việt (101 / 97 tập).</p>
-          <div class="card-rel"><strong>Connects:</strong> TennisKB · TaichiNOW · RSS.com</div>
+          <div class="card-rel"><strong>Connects:</strong> Tennis Knowledgebase Facebook · TaichiNOW · RSS.com</div>
         </div>
         <div class="card-links">
           <a class="link-btn primary" href="https://protennis-player.github.io/" target="_blank" rel="noopener">Visit Site ↗</a>
@@ -830,6 +820,34 @@
           <a class="link-btn primary" href="https://taichinow.github.io/" target="_blank" rel="noopener">TaichiNOW ↗</a>
           <a class="link-btn" href="https://taichinow.github.io/podcast/" target="_blank" rel="noopener">Podcast EN ↗</a>
           <a class="link-btn" href="https://taichinow.github.io/vi/podcast/" target="_blank" rel="noopener">Podcast VI ↗</a>
+        </div>
+      </article>
+
+<article id="card-fb-tennis" class="card" data-cat="culture" style="--cat-color: #5eb2e8">
+        <div>
+          <div class="card-top"><span class="tag">Thể · Facebook</span><span class="domain-url">facebook.com/tennisknowledgebase</span></div>
+          <h3>Tennis Knowledgebase — Facebook</h3>
+          <p class="en-only">Henry's Facebook Page for tennis technique write-ups, biomechanics notes, and Modern Tennis Techniques episode announcements.</p>
+          <p class="vi-only">Trang Facebook của Henry về kỹ thuật tennis, ghi chép cơ sinh học và thông báo các tập Kỹ Thuật Tennis Hiện Đại.</p>
+          <div class="card-rel"><strong>Connects:</strong> Pro Tennis Player · TaichiNOW Facebook</div>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://www.facebook.com/tennisknowledgebase" target="_blank" rel="noopener">Facebook ↗</a>
+          <a class="link-btn" href="https://protennis-player.github.io/" target="_blank" rel="noopener">Pro Tennis Player ↗</a>
+        </div>
+      </article>
+
+      <article id="card-fb-taichi" class="card" data-cat="culture" style="--cat-color: #e06666">
+        <div>
+          <div class="card-top"><span class="tag">Thể · Facebook</span><span class="domain-url">facebook.com/TaichiNowPage</span></div>
+          <h3>TaichiNOW — Facebook</h3>
+          <p class="en-only">Henry's Facebook Page for Tai Chi and Qigong practice, TaichiNOW podcast episodes, and longevity training notes.</p>
+          <p class="vi-only">Trang Facebook của Henry về Thái Cực Quyền, Khí Công, các tập podcast TaichiNOW và ghi chép dưỡng sinh.</p>
+          <div class="card-rel"><strong>Connects:</strong> TaichiNOW · Tennis Knowledgebase Facebook</div>
+        </div>
+        <div class="card-links">
+          <a class="link-btn primary" href="https://www.facebook.com/TaichiNowPage/" target="_blank" rel="noopener">Facebook ↗</a>
+          <a class="link-btn" href="https://taichinow.github.io/" target="_blank" rel="noopener">TaichiNOW ↗</a>
         </div>
       </article>
 
@@ -993,7 +1011,7 @@
           <p class="vi-only">Kho lưu trữ tư liệu cơ sinh học tennis, tài liệu huấn luyện và các bộ CD tham khảo.</p>
         </div>
         <div class="card-links">
-          <a class="link-btn primary" href="https://tenniskb.github.io/" target="_blank" rel="noopener">TennisKB Portal ↗</a>
+          <a class="link-btn primary" href="https://protennis-player.github.io/" target="_blank" rel="noopener">Pro Tennis Player ↗</a>
         </div>
       </article>
 
