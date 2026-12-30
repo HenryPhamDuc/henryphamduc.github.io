@@ -1345,6 +1345,36 @@
       "archive_mp3": "https://archive.org/download/alex-machine-audiobook-04-co-ban-lap-trinh-cnc-vi/machine-audiobook-04-co-ban-lap-trinh-cnc-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1L_EAofIdzrBwo8SL7TsZ_y8Kaw1HjV7C/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3482514"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 2,
+      "episode": 7,
+      "lang": "en",
+      "title": "Risk Registers That Price Fear",
+      "duration": "9 min",
+      "rss_season": 10,
+      "rss_episode": 3,
+      "archive_url": "https://archive.org/details/alex-probizintel-risk-registers-that-price-fear-en",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-risk-registers-that-price-fear-en/probizintel-podcast-s2e7-risk-registers-that-price-fear-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1zE6ubrUeh0pyUiAfOXqUnYrGcI_-6JLL/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3486484"
+    },
+    {
+      "show": "probizintel",
+      "type": "podcast",
+      "season": 2,
+      "episode": 8,
+      "lang": "vi",
+      "title": "Sổ rủi ro định giá nỗi sợ",
+      "duration": "10 min",
+      "rss_season": 10,
+      "rss_episode": 4,
+      "archive_url": "https://archive.org/details/alex-probizintel-risk-registers-that-price-fear-vi",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-risk-registers-that-price-fear-vi/probizintel-podcast-s2e8-risk-registers-that-price-fear-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1jmhD5fB4E9LDt6_hAKP5ByjEYSZXZeLd/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3486490"
     }
   ]
 }
