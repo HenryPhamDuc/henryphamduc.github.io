@@ -1317,6 +1317,34 @@
       "archive_mp3": "https://archive.org/download/alex-machine-podcast-s2e8-doc-ban-ve-vi/machine-podcast-s2e8-doc-ban-ve-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1ewrehaqFT21dwPBlOtjZR5_CfpJUQTVb/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3480862"
+    },
+    {
+      "show": "machine",
+      "type": "audiobook",
+      "book": 3,
+      "lang": "en",
+      "title": "CNC Programming Basics: Read the Program Before You Press Cycle Start",
+      "duration": "7 min",
+      "rss_season": 9,
+      "rss_episode": 9,
+      "archive_url": "https://archive.org/details/alex-machine-audiobook-03-cnc-programming-basics-en",
+      "archive_mp3": "https://archive.org/download/alex-machine-audiobook-03-cnc-programming-basics-en/machine-audiobook-03-cnc-programming-basics-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1wfcZVibYtxhqyyS4md4S0caXCXhyyW9P/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3477810"
+    },
+    {
+      "show": "machine",
+      "type": "audiobook",
+      "book": 4,
+      "lang": "vi",
+      "title": "Cơ bản lập trình CNC: Đọc chương trình trước khi bấm chạy",
+      "duration": "7 min",
+      "rss_season": 10,
+      "rss_episode": 2,
+      "archive_url": "https://archive.org/details/alex-machine-audiobook-04-co-ban-lap-trinh-cnc-vi",
+      "archive_mp3": "https://archive.org/download/alex-machine-audiobook-04-co-ban-lap-trinh-cnc-vi/machine-audiobook-04-co-ban-lap-trinh-cnc-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1L_EAofIdzrBwo8SL7TsZ_y8Kaw1HjV7C/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3482514"
     }
   ]
 }
