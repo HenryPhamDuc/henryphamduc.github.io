@@ -1375,6 +1375,20 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-risk-registers-that-price-fear-vi/probizintel-podcast-s2e8-risk-registers-that-price-fear-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1jmhD5fB4E9LDt6_hAKP5ByjEYSZXZeLd/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3486490"
+    },
+    {
+      "show": "probizintel",
+      "type": "audiobook",
+      "book": 3,
+      "lang": "en",
+      "title": "The Industrial Engineer's Business Playbook: Pricing, Quality, Teams and Growth",
+      "duration": "71 min",
+      "rss_season": 10,
+      "rss_episode": 5,
+      "archive_url": "https://archive.org/details/alex-probizintel-industrial-engineers-business-playbook-en",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-industrial-engineers-business-playbook-en/probizintel-audiobook3-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1xbg55APF-rhzCKk29Q3Er35q4fFJcTrv/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3487932"
     }
   ]
 }
