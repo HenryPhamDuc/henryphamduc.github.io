@@ -1433,6 +1433,36 @@
       "archive_mp3": "https://archive.org/download/alex-probizintel-industrial-engineers-business-playbook-vi/probizintel-audiobook4-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1tc6p56f1dO0ZfawTwuCnCt16E9QadNrh/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3492115"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 2,
+      "episode": 9,
+      "lang": "en",
+      "title": "Report Like an Engineer the Ground Trusts",
+      "duration": "4 min",
+      "rss_season": 10,
+      "rss_episode": 9,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s2e9-en",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e9-en/geotechnical-podcast-s2e9-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1oZfrgD_oDAwu63z9t72i5FFq71N91dFA/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3493228"
+    },
+    {
+      "show": "geotechnical",
+      "type": "podcast",
+      "season": 2,
+      "episode": 10,
+      "lang": "vi",
+      "title": "Báo cáo như kỹ sư mặt đất tin cậy",
+      "duration": "4 min",
+      "rss_season": 10,
+      "rss_episode": 10,
+      "archive_url": "https://archive.org/details/alex-geotechnical-podcast-s2e10-vi",
+      "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e10-vi/geotechnical-podcast-s2e10-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1LmSpcN-rBS0sgjXFCPJuDLk4t5bRKRwA/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3493233"
     }
   ]
 }
