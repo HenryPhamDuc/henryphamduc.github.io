@@ -1419,6 +1419,20 @@
       "archive_mp3": "https://archive.org/download/alex-process-control-alarms-operators-can-trust-vi/process-podcast-s2e10-alarms-operators-can-trust-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1DIBxIWKN_HYnPkFwgWW3E4dI-XiDJQHD/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3490737"
+    },
+    {
+      "show": "probizintel",
+      "type": "audiobook",
+      "book": 4,
+      "lang": "vi",
+      "title": "Cẩm nang kinh doanh cho kỹ sư công nghiệp: Định giá, chất lượng, đội ngũ và tăng trưởng",
+      "duration": "67 min",
+      "rss_season": 10,
+      "rss_episode": 8,
+      "archive_url": "https://archive.org/details/alex-probizintel-industrial-engineers-business-playbook-vi",
+      "archive_mp3": "https://archive.org/download/alex-probizintel-industrial-engineers-business-playbook-vi/probizintel-audiobook4-vi.mp3",
+      "drive_url": "https://drive.google.com/file/d/1tc6p56f1dO0ZfawTwuCnCt16E9QadNrh/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3492115"
     }
   ]
 }
