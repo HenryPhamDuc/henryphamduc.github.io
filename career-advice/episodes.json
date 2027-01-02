@@ -1463,6 +1463,20 @@
       "archive_mp3": "https://archive.org/download/alex-geotechnical-podcast-s2e10-vi/geotechnical-podcast-s2e10-vi.mp3",
       "drive_url": "https://drive.google.com/file/d/1LmSpcN-rBS0sgjXFCPJuDLk4t5bRKRwA/view?usp=drivesdk",
       "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3493233"
+    },
+    {
+      "show": "process-control",
+      "type": "audiobook",
+      "book": 5,
+      "lang": "en",
+      "title": "The Trusted Instrument Engineer: A Career Coaching Guide to Instrumentation and Control",
+      "duration": "46 min",
+      "rss_season": 11,
+      "rss_episode": 1,
+      "archive_url": "https://archive.org/details/alex-process-control-trusted-instrument-engineer-en",
+      "archive_mp3": "https://archive.org/download/alex-process-control-trusted-instrument-engineer-en/process-audiobook-5-trusted-instrument-engineer-en.mp3",
+      "drive_url": "https://drive.google.com/file/d/1WvxLdt9Ez2NA-vCkkbAtBmZFhfUAXBX1/view?usp=drivesdk",
+      "rss_url": "https://rss.com/podcasts/mot-doi-chuyen-ong/3494604"
     }
   ]
 }
